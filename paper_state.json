@@ -1029,7 +1029,7 @@
       "fee_open": 4.538118289920936,
       "opened_at": "2026-12-08T18:44:59Z",
       "opened_ms": 1796755499999,
-      "checked_until_ms": 1796757000000,
+      "checked_until_ms": 1796757300000,
       "source": "Signal-Bot",
       "capped": false
     }
