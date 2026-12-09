@@ -1,9 +1,9 @@
 {
-  "balance": 9992.238187485384,
+  "balance": 9942.117729843994,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349263,
+  "telegram_offset": 644349265,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1009,7 +1009,9 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-08 08:49:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-08 10:04:59.999000+00:00",
     "BTCUSDT_15m_MOMENTUM_2026-12-08 18:44:59.999000+00:00",
-    "BTCUSDT_5m_MOMENTUM_2026-12-08 23:24:59.999000+00:00"
+    "BTCUSDT_5m_MOMENTUM_2026-12-08 23:24:59.999000+00:00",
+    "BTCUSDT_5m_MOMENTUM_2026-12-09 00:44:59.999000+00:00",
+    "PAXGUSDT_5m_RETEST_2026-12-09 00:44:59.999000+00:00"
   ],
   "open": [
     {
@@ -1030,7 +1032,51 @@
       "fee_open": 4.538118289920936,
       "opened_at": "2026-12-08T18:44:59Z",
       "opened_ms": 1796755499999,
-      "checked_until_ms": 1796777100000,
+      "checked_until_ms": 1796777400000,
+      "source": "Signal-Bot",
+      "capped": false
+    },
+    {
+      "id": "795530",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 55.192449585952225,
+      "side": "BUY",
+      "signal_entry": 47532.29,
+      "entry": 47532.29,
+      "sl": 47349.25035714286,
+      "tp": 47806.84946428571,
+      "qty": 0.5459056864137447,
+      "notional": 25948.147399267174,
+      "risk": 99.92238187485384,
+      "fee_open": 12.974073699633589,
+      "opened_at": "2026-12-09T00:44:59Z",
+      "opened_ms": 1796777099999,
+      "checked_until_ms": 1796777400000,
+      "source": "Signal-Bot",
+      "capped": false
+    },
+    {
+      "id": "cdb7b5",
+      "symbol": "PAXGUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 64.15818214182744,
+      "side": "SELL",
+      "signal_entry": 3747.35,
+      "entry": 3747.35,
+      "sl": 3752.3835714285715,
+      "tp": 3739.7996428571423,
+      "qty": 19.825414728678357,
+      "notional": 74292.76788351285,
+      "risk": 99.7926411378575,
+      "fee_open": 37.146383941756426,
+      "opened_at": "2026-12-09T00:44:59Z",
+      "opened_ms": 1796777099999,
+      "checked_until_ms": 1796777400000,
       "source": "Signal-Bot",
       "capped": false
     }
