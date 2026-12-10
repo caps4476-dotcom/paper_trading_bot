@@ -1,5 +1,5 @@
 {
-  "balance": 9896.936501845026,
+  "balance": 9911.987656242967,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1023,30 +1023,7 @@
     "BTCUSDT_15m_MOMENTUM_2026-12-09 22:59:59.999000+00:00",
     "EURUSDT_5m_RETEST_2026-12-10 00:44:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "afd021",
-      "symbol": "EURUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 27.400793540560812,
-      "side": "BUY",
-      "signal_entry": 1.0878,
-      "entry": 1.0878,
-      "sl": 1.0873285714285716,
-      "tp": 1.088507142857143,
-      "qty": 92401.13204466228,
-      "notional": 100513.95143818365,
-      "risk": 43.56053367818728,
-      "fee_open": 50.25697571909183,
-      "opened_at": "2026-12-10T00:44:59Z",
-      "opened_ms": 1796863499999,
-      "checked_until_ms": 1796865300000,
-      "source": "Signal-Bot",
-      "capped": true
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -1479,6 +1456,33 @@
       "r_multiple": -1.073114025087602,
       "closed_at": "2026-12-10T01:05:30Z",
       "balance_after": 9896.936501845026
+    },
+    {
+      "id": "afd021",
+      "symbol": "EURUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 27.400793540560812,
+      "side": "BUY",
+      "signal_entry": 1.0878,
+      "entry": 1.0878,
+      "sl": 1.0873285714285716,
+      "tp": 1.088507142857143,
+      "qty": 92401.13204466228,
+      "notional": 100513.95143818365,
+      "risk": 43.56053367818728,
+      "fee_open": 50.25697571909183,
+      "opened_at": "2026-12-10T00:44:59Z",
+      "opened_ms": 1796863499999,
+      "source": "Signal-Bot",
+      "capped": true,
+      "exit": 1.088507142857143,
+      "reason": "TP",
+      "pnl": -35.20582132115113,
+      "r_multiple": -0.8082045454548751,
+      "closed_at": "2026-12-10T01:20:34Z",
+      "balance_after": 9911.987656242967
     }
   ],
   "created": "2026-12-08T11:45:35Z"
