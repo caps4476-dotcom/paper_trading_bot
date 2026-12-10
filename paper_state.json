@@ -1,9 +1,9 @@
 {
-  "balance": 9889.969789042172,
+  "balance": 9782.973206576497,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349290,
+  "telegram_offset": 644349291,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1027,28 +1027,6 @@
   ],
   "open": [
     {
-      "id": "ad3fa3",
-      "symbol": "BTCUSDT",
-      "timeframe": "15m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 36.729365808969405,
-      "side": "BUY",
-      "signal_entry": 48753.21,
-      "entry": 48753.21,
-      "sl": 48448.37464285714,
-      "tp": 49210.46303571429,
-      "qty": 0.32515872663674505,
-      "notional": 15852.531683053825,
-      "risk": 99.11987656242967,
-      "fee_open": 7.926265841526913,
-      "opened_at": "2026-12-10T06:44:59Z",
-      "opened_ms": 1796885099999,
-      "checked_until_ms": 1796889300000,
-      "source": "Signal-Bot",
-      "capped": false
-    },
-    {
       "id": "6a41f5",
       "symbol": "BTCUSDT",
       "timeframe": "5m",
@@ -1066,7 +1044,7 @@
       "fee_open": 14.091601359267804,
       "opened_at": "2026-12-10T07:14:59Z",
       "opened_ms": 1796886899999,
-      "checked_until_ms": 1796889300000,
+      "checked_until_ms": 1796889660000,
       "source": "Signal-Bot",
       "capped": false
     }
@@ -1530,6 +1508,33 @@
       "r_multiple": -0.8082045454548751,
       "closed_at": "2026-12-10T01:20:34Z",
       "balance_after": 9911.987656242967
+    },
+    {
+      "id": "ad3fa3",
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 36.729365808969405,
+      "side": "BUY",
+      "signal_entry": 48753.21,
+      "entry": 48753.21,
+      "sl": 48448.37464285714,
+      "tp": 49210.46303571429,
+      "qty": 0.32515872663674505,
+      "notional": 15852.531683053825,
+      "risk": 99.11987656242967,
+      "fee_open": 7.926265841526913,
+      "opened_at": "2026-12-10T06:44:59Z",
+      "opened_ms": 1796885099999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 48448.37464285714,
+      "reason": "SL",
+      "pnl": -114.92284830720227,
+      "r_multiple": -1.1594329239788677,
+      "closed_at": "2026-12-10T08:01:06Z",
+      "balance_after": 9782.973206576497
     }
   ],
   "created": "2026-12-08T11:45:35Z"
