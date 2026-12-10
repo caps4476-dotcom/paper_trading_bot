@@ -1,9 +1,9 @@
 {
-  "balance": 10001.138168099273,
+  "balance": 9896.936501845026,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349286,
+  "telegram_offset": 644349287,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1025,28 +1025,6 @@
   ],
   "open": [
     {
-      "id": "5b61e8",
-      "symbol": "BTCUSDT",
-      "timeframe": "15m",
-      "category": "Momentum",
-      "category_key": "MOMENTUM",
-      "rsi": 56.92685239015583,
-      "side": "BUY",
-      "signal_entry": 50366.9,
-      "entry": 50366.9,
-      "sl": 49682.6975,
-      "tp": 51393.20375,
-      "qty": 0.14696082116493492,
-      "notional": 7401.960983532161,
-      "risk": 100.5509612431013,
-      "fee_open": 3.7009804917660807,
-      "opened_at": "2026-12-09T22:59:59Z",
-      "opened_ms": 1796857199999,
-      "checked_until_ms": 1796864400000,
-      "source": "Signal-Bot",
-      "capped": false
-    },
-    {
       "id": "afd021",
       "symbol": "EURUSDT",
       "timeframe": "5m",
@@ -1064,7 +1042,7 @@
       "fee_open": 50.25697571909183,
       "opened_at": "2026-12-10T00:44:59Z",
       "opened_ms": 1796863499999,
-      "checked_until_ms": 1796864400000,
+      "checked_until_ms": 1796864700000,
       "source": "Signal-Bot",
       "capped": true
     }
@@ -1474,6 +1452,33 @@
       "r_multiple": -1.1165195839381228,
       "closed_at": "2026-12-09T21:45:35Z",
       "balance_after": 10055.09612431013
+    },
+    {
+      "id": "5b61e8",
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 56.92685239015583,
+      "side": "BUY",
+      "signal_entry": 50366.9,
+      "entry": 50366.9,
+      "sl": 49682.6975,
+      "tp": 51393.20375,
+      "qty": 0.14696082116493492,
+      "notional": 7401.960983532161,
+      "risk": 100.5509612431013,
+      "fee_open": 3.7009804917660807,
+      "opened_at": "2026-12-09T22:59:59Z",
+      "opened_ms": 1796857199999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 49682.6975,
+      "reason": "SL",
+      "pnl": -107.9026467460119,
+      "r_multiple": -1.073114025087602,
+      "closed_at": "2026-12-10T01:05:30Z",
+      "balance_after": 9896.936501845026
     }
   ],
   "created": "2026-12-08T11:45:35Z"
