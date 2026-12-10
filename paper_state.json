@@ -1,5 +1,5 @@
 {
-  "balance": 9782.973206576497,
+  "balance": 9917.51680653368,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1025,30 +1025,7 @@
     "BTCUSDT_15m_RETEST_2026-12-10 06:44:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-10 07:14:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "6a41f5",
-      "symbol": "BTCUSDT",
-      "timeframe": "5m",
-      "category": "Momentum",
-      "category_key": "MOMENTUM",
-      "rsi": 41.91406063737848,
-      "side": "SELL",
-      "signal_entry": 48632.98,
-      "entry": 48632.98,
-      "sl": 48803.88464285714,
-      "tp": 48376.62303571429,
-      "qty": 0.5795080358747419,
-      "notional": 28183.202718535606,
-      "risk": 99.04061390401442,
-      "fee_open": 14.091601359267804,
-      "opened_at": "2026-12-10T07:14:59Z",
-      "opened_ms": 1796886899999,
-      "checked_until_ms": 1796890200000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -1535,6 +1512,33 @@
       "r_multiple": -1.1594329239788677,
       "closed_at": "2026-12-10T08:01:06Z",
       "balance_after": 9782.973206576497
+    },
+    {
+      "id": "6a41f5",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 41.91406063737848,
+      "side": "SELL",
+      "signal_entry": 48632.98,
+      "entry": 48632.98,
+      "sl": 48803.88464285714,
+      "tp": 48376.62303571429,
+      "qty": 0.5795080358747419,
+      "notional": 28183.202718535606,
+      "risk": 99.04061390401442,
+      "fee_open": 14.091601359267804,
+      "opened_at": "2026-12-10T07:14:59Z",
+      "opened_ms": 1796886899999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 48376.62303571429,
+      "reason": "TP",
+      "pnl": 120.45199859791614,
+      "r_multiple": 1.2161879238213593,
+      "closed_at": "2026-12-10T08:15:37Z",
+      "balance_after": 9917.51680653368
     }
   ],
   "created": "2026-12-08T11:45:35Z"
