@@ -3,7 +3,7 @@
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349324,
+  "telegram_offset": 644349326,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1061,7 +1061,7 @@
       "fee_open": 5.524439314178197,
       "opened_at": "2026-12-11T15:59:59Z",
       "opened_ms": 1797004799999,
-      "checked_until_ms": 1797023700000,
+      "checked_until_ms": 1797024000000,
       "source": "Signal-Bot",
       "capped": false
     }
