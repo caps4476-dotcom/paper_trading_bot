@@ -1,5 +1,5 @@
 {
-  "balance": 9534.661957754308,
+  "balance": 9431.400762329538,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1043,30 +1043,7 @@
     "BTCUSDT_15m_MOMENTUM_2026-12-11 20:29:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-11 21:19:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "23e321",
-      "symbol": "BTCUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 60.57741430206119,
-      "side": "SELL",
-      "signal_entry": 46707.93,
-      "entry": 46707.93,
-      "sl": 47120.895,
-      "tp": 46088.482500000006,
-      "qty": 0.23655252177427677,
-      "notional": 11048.878628356395,
-      "risk": 97.68791215451338,
-      "fee_open": 5.524439314178197,
-      "opened_at": "2026-12-11T15:59:59Z",
-      "opened_ms": 1797004799999,
-      "checked_until_ms": 1797033900000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -2039,6 +2016,33 @@
       "r_multiple": -1.302016720865895,
       "closed_at": "2026-12-11T22:15:36Z",
       "balance_after": 9534.661957754308
+    },
+    {
+      "id": "23e321",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 60.57741430206119,
+      "side": "SELL",
+      "signal_entry": 46707.93,
+      "entry": 46707.93,
+      "sl": 47120.895,
+      "tp": 46088.482500000006,
+      "qty": 0.23655252177427677,
+      "notional": 11048.878628356395,
+      "risk": 97.68791215451338,
+      "fee_open": 5.524439314178197,
+      "opened_at": "2026-12-11T15:59:59Z",
+      "opened_ms": 1797004799999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 47120.895,
+      "reason": "SL",
+      "pnl": -108.78563473894704,
+      "r_multiple": -1.1136038465729552,
+      "closed_at": "2026-12-12T00:10:35Z",
+      "balance_after": 9431.400762329538
     }
   ],
   "created": "2026-12-08T11:45:35Z"
