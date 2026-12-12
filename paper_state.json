@@ -1,9 +1,9 @@
 {
-  "balance": 9300.511012605248,
+  "balance": 9421.48995568402,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349331,
+  "telegram_offset": 644349332,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1045,30 +1045,7 @@
     "BTCUSDT_15m_RETEST_2026-12-12 00:44:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-12 06:24:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "63117a",
-      "symbol": "BTCUSDT",
-      "timeframe": "5m",
-      "category": "Momentum",
-      "category_key": "MOMENTUM",
-      "rsi": 56.67199259657189,
-      "side": "BUY",
-      "signal_entry": 47598.04,
-      "entry": 47598.04,
-      "sl": 47479.68892857143,
-      "tp": 47775.56660714286,
-      "qty": 0.7874242984658787,
-      "notional": 37479.853255350834,
-      "risk": 93.19250939232923,
-      "fee_open": 18.739926627675416,
-      "opened_at": "2026-12-12T06:24:59Z",
-      "opened_ms": 1797056699999,
-      "checked_until_ms": 1797060000000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -2095,6 +2072,33 @@
       "r_multiple": -1.1891109912809303,
       "closed_at": "2026-12-12T01:25:28Z",
       "balance_after": 9319.250939232923
+    },
+    {
+      "id": "63117a",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 56.67199259657189,
+      "side": "BUY",
+      "signal_entry": 47598.04,
+      "entry": 47598.04,
+      "sl": 47479.68892857143,
+      "tp": 47775.56660714286,
+      "qty": 0.7874242984658787,
+      "notional": 37479.853255350834,
+      "risk": 93.19250939232923,
+      "fee_open": 18.739926627675416,
+      "opened_at": "2026-12-12T06:24:59Z",
+      "opened_ms": 1797056699999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 47775.56660714286,
+      "reason": "TP",
+      "pnl": 102.23901645109589,
+      "r_multiple": 1.097073328293822,
+      "closed_at": "2026-12-12T07:25:26Z",
+      "balance_after": 9421.48995568402
     }
   ],
   "created": "2026-12-08T11:45:35Z"
