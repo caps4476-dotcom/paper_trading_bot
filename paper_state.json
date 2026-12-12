@@ -1,9 +1,9 @@
 {
-  "balance": 9612.723618456257,
+  "balance": 9594.309389898764,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349336,
+  "telegram_offset": 644349337,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1045,9 +1045,33 @@
     "BTCUSDT_15m_RETEST_2026-12-12 00:44:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-12 06:24:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-12 09:04:59.999000+00:00",
-    "BTCUSDT_5m_MOMENTUM_2026-12-12 12:59:59.999000+00:00"
+    "BTCUSDT_5m_MOMENTUM_2026-12-12 12:59:59.999000+00:00",
+    "BTCUSDT_5m_RETEST_2026-12-12 18:34:59.999000+00:00"
   ],
-  "open": [],
+  "open": [
+    {
+      "id": "eceaae",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 36.233342919448795,
+      "side": "BUY",
+      "signal_entry": 47735.22,
+      "entry": 47735.22,
+      "sl": 47610.62464285715,
+      "tp": 47922.11303571428,
+      "qty": 0.7715153950267035,
+      "notional": 36828.4571149866,
+      "risk": 96.12723618456258,
+      "fee_open": 18.414228557493303,
+      "opened_at": "2026-12-12T18:34:59Z",
+      "opened_ms": 1797100499999,
+      "checked_until_ms": 1797100800000,
+      "source": "Signal-Bot",
+      "capped": false
+    }
+  ],
   "closed": [
     {
       "id": "a63dc7",
