@@ -1,9 +1,9 @@
 {
-  "balance": 9633.984479624352,
+  "balance": 9518.306071337342,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349352,
+  "telegram_offset": 644349353,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1075,31 +1075,9 @@
       "fee_open": 48.50843899601056,
       "opened_at": "2026-12-13T09:04:59Z",
       "opened_ms": 1797152699999,
-      "checked_until_ms": 1797156000000,
+      "checked_until_ms": 1797156300000,
       "source": "Signal-Bot",
       "capped": true
-    },
-    {
-      "id": "c736a9",
-      "symbol": "BTCUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 33.616972066157246,
-      "side": "BUY",
-      "signal_entry": 48251.2,
-      "entry": 48251.2,
-      "sl": 48129.87142857142,
-      "tp": 48433.19285714286,
-      "qty": 0.7956229309012285,
-      "notional": 38389.76116350135,
-      "risk": 96.53179360206103,
-      "fee_open": 19.194880581750677,
-      "opened_at": "2026-12-13T09:19:59Z",
-      "opened_ms": 1797153599999,
-      "checked_until_ms": 1797156000000,
-      "source": "Signal-Bot",
-      "capped": false
     }
   ],
   "closed": [
@@ -2398,6 +2376,33 @@
       "r_multiple": 1.2909612372219592,
       "closed_at": "2026-12-13T05:05:28Z",
       "balance_after": 9701.687799202113
+    },
+    {
+      "id": "c736a9",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 33.616972066157246,
+      "side": "BUY",
+      "signal_entry": 48251.2,
+      "entry": 48251.2,
+      "sl": 48129.87142857142,
+      "tp": 48433.19285714286,
+      "qty": 0.7956229309012285,
+      "notional": 38389.76116350135,
+      "risk": 96.53179360206103,
+      "fee_open": 19.194880581750677,
+      "opened_at": "2026-12-13T09:19:59Z",
+      "opened_ms": 1797153599999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 48129.87142857142,
+      "reason": "SL",
+      "pnl": -134.87328886876136,
+      "r_multiple": -1.3971903332155813,
+      "closed_at": "2026-12-13T10:05:28Z",
+      "balance_after": 9518.306071337342
     }
   ],
   "created": "2026-12-08T11:45:35Z"
