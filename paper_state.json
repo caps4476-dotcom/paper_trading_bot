@@ -1,5 +1,5 @@
 {
-  "balance": 9518.306071337342,
+  "balance": 9495.82190551069,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1056,30 +1056,7 @@
     "EURUSDT_5m_RETEST_2026-12-13 09:04:59.999000+00:00",
     "BTCUSDT_5m_RETEST_2026-12-13 09:19:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "39ce54",
-      "symbol": "EURUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 39.63420666367078,
-      "side": "BUY",
-      "signal_entry": 1.0779,
-      "entry": 1.0779,
-      "sl": 1.077707142857143,
-      "tp": 1.0781892857142856,
-      "qty": 90005.45318862707,
-      "notional": 97016.87799202112,
-      "risk": 17.358194543517595,
-      "fee_open": 48.50843899601056,
-      "opened_at": "2026-12-13T09:04:59Z",
-      "opened_ms": 1797152699999,
-      "checked_until_ms": 1797164400000,
-      "source": "Signal-Bot",
-      "capped": true
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -2403,6 +2380,33 @@
       "r_multiple": -1.3971903332155813,
       "closed_at": "2026-12-13T10:05:28Z",
       "balance_after": 9518.306071337342
+    },
+    {
+      "id": "39ce54",
+      "symbol": "EURUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 39.63420666367078,
+      "side": "BUY",
+      "signal_entry": 1.0779,
+      "entry": 1.0779,
+      "sl": 1.077707142857143,
+      "tp": 1.0781892857142856,
+      "qty": 90005.45318862707,
+      "notional": 97016.87799202112,
+      "risk": 17.358194543517595,
+      "fee_open": 48.50843899601056,
+      "opened_at": "2026-12-13T09:04:59Z",
+      "opened_ms": 1797152699999,
+      "source": "Signal-Bot",
+      "capped": true,
+      "exit": 1.0781892857142856,
+      "reason": "TP",
+      "pnl": -70.99260482266236,
+      "r_multiple": -4.0898611111127625,
+      "closed_at": "2026-12-13T12:25:25Z",
+      "balance_after": 9495.82190551069
     }
   ],
   "created": "2026-12-08T11:45:35Z"
