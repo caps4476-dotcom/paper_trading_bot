@@ -1,5 +1,5 @@
 {
-  "balance": 9164.950984545192,
+  "balance": 9057.523069769131,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1061,30 +1061,7 @@
     "BTCUSDT_15m_MOMENTUM_2026-12-13 22:14:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-14 00:24:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "2c8dc5",
-      "symbol": "BTCUSDT",
-      "timeframe": "5m",
-      "category": "Momentum",
-      "category_key": "MOMENTUM",
-      "rsi": 63.8854423616756,
-      "side": "BUY",
-      "signal_entry": 47952.01,
-      "entry": 47952.01,
-      "sl": 47811.520000000004,
-      "tp": 48162.744999999995,
-      "qty": 0.6534713229590681,
-      "notional": 31335.263413246463,
-      "risk": 91.80618616251815,
-      "fee_open": 15.667631706623233,
-      "opened_at": "2026-12-14T00:24:59Z",
-      "opened_ms": 1797207899999,
-      "checked_until_ms": 1797208200000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -2543,6 +2520,33 @@
       "r_multiple": -1.2996121497000641,
       "closed_at": "2026-12-13T23:05:27Z",
       "balance_after": 9180.618616251815
+    },
+    {
+      "id": "2c8dc5",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 63.8854423616756,
+      "side": "BUY",
+      "signal_entry": 47952.01,
+      "entry": 47952.01,
+      "sl": 47811.520000000004,
+      "tp": 48162.744999999995,
+      "qty": 0.6534713229590681,
+      "notional": 31335.263413246463,
+      "risk": 91.80618616251815,
+      "fee_open": 15.667631706623233,
+      "opened_at": "2026-12-14T00:24:59Z",
+      "opened_ms": 1797207899999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 47811.520000000004,
+      "reason": "SL",
+      "pnl": -123.09554648268336,
+      "r_multiple": -1.3408197380596534,
+      "closed_at": "2026-12-14T00:35:27Z",
+      "balance_after": 9057.523069769131
     }
   ],
   "created": "2026-12-08T11:45:35Z"
