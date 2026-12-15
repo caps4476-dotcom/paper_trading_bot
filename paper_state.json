@@ -1,5 +1,5 @@
 {
-  "balance": 8517.179212708194,
+  "balance": 8428.138198524697,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1080,30 +1080,7 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-15 14:14:59.999000+00:00",
     "BTCUSDT_15m_MOMENTUM_2026-12-15 15:14:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "5ae58c",
-      "symbol": "BTCUSDT",
-      "timeframe": "15m",
-      "category": "Momentum",
-      "category_key": "MOMENTUM",
-      "rsi": 34.61450613584377,
-      "side": "SELL",
-      "signal_entry": 44696.98,
-      "entry": 44696.98,
-      "sl": 45199.60428571429,
-      "tp": 43943.04357142857,
-      "qty": 0.16952957079096284,
-      "notional": 7577.459835052251,
-      "risk": 85.2096794262572,
-      "fee_open": 3.7887299175261258,
-      "opened_at": "2026-12-15T15:14:59Z",
-      "opened_ms": 1797347699999,
-      "checked_until_ms": 1797349500000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -3075,6 +3052,33 @@
       "r_multiple": 1.342658755700584,
       "closed_at": "2026-12-15T15:10:36Z",
       "balance_after": 8520.967942625719
+    },
+    {
+      "id": "5ae58c",
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 34.61450613584377,
+      "side": "SELL",
+      "signal_entry": 44696.98,
+      "entry": 44696.98,
+      "sl": 45199.60428571429,
+      "tp": 43943.04357142857,
+      "qty": 0.16952957079096284,
+      "notional": 7577.459835052251,
+      "risk": 85.2096794262572,
+      "fee_open": 3.7887299175261258,
+      "opened_at": "2026-12-15T15:14:59Z",
+      "opened_ms": 1797347699999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 45199.60428571429,
+      "reason": "SL",
+      "pnl": -92.82974410102257,
+      "r_multiple": -1.0894272191384078,
+      "closed_at": "2026-12-15T15:50:38Z",
+      "balance_after": 8428.138198524697
     }
   ],
   "created": "2026-12-08T11:45:35Z"
