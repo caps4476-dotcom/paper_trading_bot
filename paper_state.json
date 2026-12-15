@@ -1,5 +1,5 @@
 {
-  "balance": 8709.918051029641,
+  "balance": 8615.928167893984,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1076,30 +1076,7 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-15 07:59:59.999000+00:00",
     "BTCUSDT_5m_RETEST_2026-12-15 08:54:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "628894",
-      "symbol": "BTCUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 62.196901530331324,
-      "side": "SELL",
-      "signal_entry": 44625.01,
-      "entry": 44625.01,
-      "sl": 44911.898928571434,
-      "tp": 44194.67660714286,
-      "qty": 0.30383526545671347,
-      "notional": 13558.651759358494,
-      "risk": 87.1669737690932,
-      "fee_open": 6.779325879679248,
-      "opened_at": "2026-12-15T08:54:59Z",
-      "opened_ms": 1797324899999,
-      "checked_until_ms": 1797327900000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -2963,6 +2940,33 @@
       "r_multiple": -1.1806709400214024,
       "closed_at": "2026-12-15T08:35:29Z",
       "balance_after": 8716.69737690932
+    },
+    {
+      "id": "628894",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 62.196901530331324,
+      "side": "SELL",
+      "signal_entry": 44625.01,
+      "entry": 44625.01,
+      "sl": 44911.898928571434,
+      "tp": 44194.67660714286,
+      "qty": 0.30383526545671347,
+      "notional": 13558.651759358494,
+      "risk": 87.1669737690932,
+      "fee_open": 6.779325879679248,
+      "opened_at": "2026-12-15T08:54:59Z",
+      "opened_ms": 1797324899999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 44911.898928571434,
+      "reason": "SL",
+      "pnl": -100.76920901533624,
+      "r_multiple": -1.1560480381282434,
+      "closed_at": "2026-12-15T09:50:37Z",
+      "balance_after": 8615.928167893984
     }
   ],
   "created": "2026-12-08T11:45:35Z"
