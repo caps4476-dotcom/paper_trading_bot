@@ -1,5 +1,5 @@
 {
-  "balance": 8812.896203557575,
+  "balance": 8716.69737690932,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1075,30 +1075,7 @@
     "PAXGUSDT_15m_RETEST_2026-12-15 03:29:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-15 07:59:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "598077",
-      "symbol": "BTCUSDT",
-      "timeframe": "5m",
-      "category": "Momentum",
-      "category_key": "MOMENTUM",
-      "rsi": 44.12231756340487,
-      "side": "SELL",
-      "signal_entry": 44134.03,
-      "entry": 44134.03,
-      "sl": 44378.98642857143,
-      "tp": 43766.595357142854,
-      "qty": 0.36009842862365715,
-      "notional": 15892.594851829343,
-      "risk": 88.2084250098349,
-      "fee_open": 7.946297425914672,
-      "opened_at": "2026-12-15T07:59:59Z",
-      "opened_ms": 1797321599999,
-      "checked_until_ms": 1797323400000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -2935,6 +2912,33 @@
       "r_multiple": -1.2457670049793907,
       "closed_at": "2026-12-15T07:45:40Z",
       "balance_after": 8820.84250098349
+    },
+    {
+      "id": "598077",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 44.12231756340487,
+      "side": "SELL",
+      "signal_entry": 44134.03,
+      "entry": 44134.03,
+      "sl": 44378.98642857143,
+      "tp": 43766.595357142854,
+      "qty": 0.36009842862365715,
+      "notional": 15892.594851829343,
+      "risk": 88.2084250098349,
+      "fee_open": 7.946297425914672,
+      "opened_at": "2026-12-15T07:59:59Z",
+      "opened_ms": 1797321599999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 44378.98642857143,
+      "reason": "SL",
+      "pnl": -104.14512407416915,
+      "r_multiple": -1.1806709400214024,
+      "closed_at": "2026-12-15T08:35:29Z",
+      "balance_after": 8716.69737690932
     }
   ],
   "created": "2026-12-08T11:45:35Z"
