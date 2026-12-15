@@ -1,5 +1,5 @@
 {
-  "balance": 8428.138198524697,
+  "balance": 8344.067519994414,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1078,9 +1078,56 @@
     "BTCUSDT_5m_RETEST_2026-12-15 10:09:59.999000+00:00",
     "BTCUSDT_5m_RETEST_2026-12-15 10:29:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-15 14:14:59.999000+00:00",
-    "BTCUSDT_15m_MOMENTUM_2026-12-15 15:14:59.999000+00:00"
+    "BTCUSDT_15m_MOMENTUM_2026-12-15 15:14:59.999000+00:00",
+    "EURUSDT_5m_RETEST_2026-12-15 21:59:59.999000+00:00",
+    "PAXGUSDT_5m_RETEST_2026-12-15 22:04:59.999000+00:00"
   ],
-  "open": [],
+  "open": [
+    {
+      "id": "126777",
+      "symbol": "EURUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 32.498322910342026,
+      "side": "BUY",
+      "signal_entry": 1.0774,
+      "entry": 1.0774,
+      "sl": 1.0770035714285713,
+      "tp": 1.077994642857143,
+      "qty": 78226.6400457091,
+      "notional": 84281.38198524698,
+      "risk": 31.011275160982184,
+      "fee_open": 42.14069099262348,
+      "opened_at": "2026-12-15T21:59:59Z",
+      "opened_ms": 1797371999999,
+      "checked_until_ms": 1797372480000,
+      "source": "Signal-Bot",
+      "capped": true
+    },
+    {
+      "id": "dd8940",
+      "symbol": "PAXGUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 38.543179167687406,
+      "side": "BUY",
+      "signal_entry": 3688.89,
+      "entry": 3688.89,
+      "sl": 3685.388571428571,
+      "tp": 3694.142142857143,
+      "qty": 22.733118926105345,
+      "notional": 83859.97507532075,
+      "risk": 79.59839212555252,
+      "fee_open": 41.929987537660374,
+      "opened_at": "2026-12-15T22:04:59Z",
+      "opened_ms": 1797372299999,
+      "checked_until_ms": 1797372480000,
+      "source": "Signal-Bot",
+      "capped": true
+    }
+  ],
   "closed": [
     {
       "id": "a63dc7",
