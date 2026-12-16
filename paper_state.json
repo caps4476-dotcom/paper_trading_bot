@@ -1,9 +1,9 @@
 {
-  "balance": 8181.466044829628,
+  "balance": 8140.55871460548,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349406,
+  "telegram_offset": 644349407,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1081,7 +1081,8 @@
     "BTCUSDT_15m_MOMENTUM_2026-12-15 15:14:59.999000+00:00",
     "EURUSDT_5m_RETEST_2026-12-15 21:59:59.999000+00:00",
     "PAXGUSDT_5m_RETEST_2026-12-15 22:04:59.999000+00:00",
-    "EURUSDT_5m_RETEST_2026-12-15 23:49:59.999000+00:00"
+    "EURUSDT_5m_RETEST_2026-12-15 23:49:59.999000+00:00",
+    "EURUSDT_5m_RETEST_2026-12-16 00:04:59.999000+00:00"
   ],
   "open": [
     {
@@ -1102,7 +1103,7 @@
       "fee_open": 42.14069099262348,
       "opened_at": "2026-12-15T21:59:59Z",
       "opened_ms": 1797371999999,
-      "checked_until_ms": 1797379500000,
+      "checked_until_ms": 1797379800000,
       "source": "Signal-Bot",
       "capped": true
     },
@@ -1124,7 +1125,29 @@
       "fee_open": 41.11289469763632,
       "opened_at": "2026-12-15T23:49:59Z",
       "opened_ms": 1797378599999,
-      "checked_until_ms": 1797379500000,
+      "checked_until_ms": 1797379800000,
+      "source": "Signal-Bot",
+      "capped": true
+    },
+    {
+      "id": "ffa74d",
+      "symbol": "EURUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 37.92303503019495,
+      "side": "BUY",
+      "signal_entry": 1.0772,
+      "entry": 1.0772,
+      "sl": 1.0769214285714284,
+      "tp": 1.0776178571428572,
+      "qty": 75951.22581535118,
+      "notional": 81814.66044829629,
+      "risk": 21.157841477144462,
+      "fee_open": 40.90733022414815,
+      "opened_at": "2026-12-16T00:04:59Z",
+      "opened_ms": 1797379499999,
+      "checked_until_ms": 1797379800000,
       "source": "Signal-Bot",
       "capped": true
     }
