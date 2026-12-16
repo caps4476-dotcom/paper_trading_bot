@@ -1,9 +1,9 @@
 {
-  "balance": 8237.839894207065,
+  "balance": 8131.546011254026,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349421,
+  "telegram_offset": 644349422,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1090,30 +1090,7 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-16 17:54:59.999000+00:00",
     "PAXGUSDT_5m_RETEST_2026-12-16 19:19:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "0c8863",
-      "symbol": "PAXGUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 63.024202480810224,
-      "side": "SELL",
-      "signal_entry": 3626.58,
-      "entry": 3626.58,
-      "sl": 3632.9175,
-      "tp": 3617.0737499999996,
-      "qty": 13.035862237227754,
-      "notional": 47275.59727228543,
-      "risk": 82.61477692843208,
-      "fee_open": 23.637798636142715,
-      "opened_at": "2026-12-16T19:19:59Z",
-      "opened_ms": 1797448799999,
-      "checked_until_ms": 1797451260000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -3355,6 +3332,33 @@
       "r_multiple": -1.1779377271987825,
       "closed_at": "2026-12-16T18:50:39Z",
       "balance_after": 8261.477692843207
+    },
+    {
+      "id": "0c8863",
+      "symbol": "PAXGUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 63.024202480810224,
+      "side": "SELL",
+      "signal_entry": 3626.58,
+      "entry": 3626.58,
+      "sl": 3632.9175,
+      "tp": 3617.0737499999996,
+      "qty": 13.035862237227754,
+      "notional": 47275.59727228543,
+      "risk": 82.61477692843208,
+      "fee_open": 23.637798636142715,
+      "opened_at": "2026-12-16T19:19:59Z",
+      "opened_ms": 1797448799999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 3632.9175,
+      "reason": "SL",
+      "pnl": -129.93168158918172,
+      "r_multiple": -1.572741420118335,
+      "closed_at": "2026-12-16T20:05:50Z",
+      "balance_after": 8131.546011254026
     }
   ],
   "created": "2026-12-08T11:45:35Z"
