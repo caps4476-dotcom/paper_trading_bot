@@ -1,5 +1,5 @@
 {
-  "balance": 8142.416437811607,
+  "balance": 8021.83702611879,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1100,30 +1100,7 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-17 14:59:59.999000+00:00",
     "PAXGUSDT_5m_RETEST_2026-12-17 21:19:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "f503f6",
-      "symbol": "PAXGUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 38.31019009587085,
-      "side": "BUY",
-      "signal_entry": 3684.14,
-      "entry": 3684.14,
-      "sl": 3680.5517857142854,
-      "tp": 3689.5223214285716,
-      "qty": 22.21232934505271,
-      "notional": 81833.33103328248,
-      "risk": 79.70259747491258,
-      "fee_open": 40.916665516641245,
-      "opened_at": "2026-12-17T21:19:59Z",
-      "opened_ms": 1797542399999,
-      "checked_until_ms": 1797543300000,
-      "source": "Signal-Bot",
-      "capped": true
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -3635,6 +3612,33 @@
       "r_multiple": -1.1656454098018123,
       "closed_at": "2026-12-17T15:10:44Z",
       "balance_after": 8183.3331033282475
+    },
+    {
+      "id": "f503f6",
+      "symbol": "PAXGUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 38.31019009587085,
+      "side": "BUY",
+      "signal_entry": 3684.14,
+      "entry": 3684.14,
+      "sl": 3680.5517857142854,
+      "tp": 3689.5223214285716,
+      "qty": 22.21232934505271,
+      "notional": 81833.33103328248,
+      "risk": 79.70259747491258,
+      "fee_open": 40.916665516641245,
+      "opened_at": "2026-12-17T21:19:59Z",
+      "opened_ms": 1797542399999,
+      "source": "Signal-Bot",
+      "capped": true,
+      "exit": 3680.5517857142854,
+      "reason": "SL",
+      "pnl": -161.4960772094576,
+      "r_multiple": -2.0262335523041215,
+      "closed_at": "2026-12-17T21:40:34Z",
+      "balance_after": 8021.83702611879
     }
   ],
   "created": "2026-12-08T11:45:35Z"
