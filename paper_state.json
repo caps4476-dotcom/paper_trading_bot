@@ -1,5 +1,5 @@
 {
-  "balance": 7680.83780465314,
+  "balance": 7582.674320142788,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1107,30 +1107,7 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-18 12:34:59.999000+00:00",
     "PAXGUSDT_5m_RETEST_2026-12-18 16:34:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "57e08b",
-      "symbol": "PAXGUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 62.000032541509405,
-      "side": "SELL",
-      "signal_entry": 3631.86,
-      "entry": 3631.86,
-      "sl": 3638.486785714286,
-      "tp": 3621.9198214285716,
-      "qty": 11.622442128139792,
-      "notional": 42211.08266750578,
-      "risk": 77.01943345986892,
-      "fee_open": 21.105541333752896,
-      "opened_at": "2026-12-18T16:34:59Z",
-      "opened_ms": 1797611699999,
-      "checked_until_ms": 1797616500000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -3831,6 +3808,33 @@
       "r_multiple": 1.136786003495152,
       "closed_at": "2026-12-18T13:01:22Z",
       "balance_after": 7701.943345986892
+    },
+    {
+      "id": "57e08b",
+      "symbol": "PAXGUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 62.000032541509405,
+      "side": "SELL",
+      "signal_entry": 3631.86,
+      "entry": 3631.86,
+      "sl": 3638.486785714286,
+      "tp": 3621.9198214285716,
+      "qty": 11.622442128139792,
+      "notional": 42211.08266750578,
+      "risk": 77.01943345986892,
+      "fee_open": 21.105541333752896,
+      "opened_at": "2026-12-18T16:34:59Z",
+      "opened_ms": 1797611699999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 3638.486785714286,
+      "reason": "SL",
+      "pnl": -119.26902584410465,
+      "r_multiple": -1.5485575586095415,
+      "closed_at": "2026-12-18T18:01:07Z",
+      "balance_after": 7582.674320142788
     }
   ],
   "created": "2026-12-08T11:45:35Z"
