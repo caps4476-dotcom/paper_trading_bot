@@ -1,9 +1,9 @@
 {
-  "balance": 7613.619012566589,
+  "balance": 7414.732743503809,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349467,
+  "telegram_offset": 644349469,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1111,32 +1111,10 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-19 10:59:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-19 12:49:59.999000+00:00",
     "BTCUSDT_5m_RETEST_2026-12-19 16:14:59.999000+00:00",
-    "BTCUSDT_5m_RETEST_2026-12-19 17:14:59.999000+00:00"
+    "BTCUSDT_5m_RETEST_2026-12-19 17:14:59.999000+00:00",
+    "BTCUSDT_5m_RETEST_2026-12-19 17:24:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "d509b5",
-      "symbol": "BTCUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 33.12003553868091,
-      "side": "BUY",
-      "signal_entry": 47045.23,
-      "entry": 47045.23,
-      "sl": 46931.60071428572,
-      "tp": 47215.67392857143,
-      "qty": 0.67143014738355,
-      "notional": 31587.58571259301,
-      "risk": 76.29412805422886,
-      "fee_open": 15.793792856296504,
-      "opened_at": "2026-12-19T17:14:59Z",
-      "opened_ms": 1797700499999,
-      "checked_until_ms": 1797701100000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -3999,6 +3977,60 @@
       "r_multiple": -1.4302622866382406,
       "closed_at": "2026-12-19T17:10:40Z",
       "balance_after": 7629.412805422886
+    },
+    {
+      "id": "d509b5",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 33.12003553868091,
+      "side": "BUY",
+      "signal_entry": 47045.23,
+      "entry": 47045.23,
+      "sl": 46931.60071428572,
+      "tp": 47215.67392857143,
+      "qty": 0.67143014738355,
+      "notional": 31587.58571259301,
+      "risk": 76.29412805422886,
+      "fee_open": 15.793792856296504,
+      "opened_at": "2026-12-19T17:14:59Z",
+      "opened_ms": 1797700499999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 46931.60071428572,
+      "reason": "SL",
+      "pnl": -107.84356670279476,
+      "r_multiple": -1.4135238117688556,
+      "closed_at": "2026-12-19T17:30:53Z",
+      "balance_after": 7506.200052127251
+    },
+    {
+      "id": "fe32b1",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 30.442833694617548,
+      "side": "BUY",
+      "signal_entry": 46990.14,
+      "entry": 46990.14,
+      "sl": 46873.74964285714,
+      "tp": 47164.725535714286,
+      "qty": 0.6541451714269998,
+      "notional": 30738.37318567872,
+      "risk": 76.13619012566589,
+      "fee_open": 15.36918659283936,
+      "opened_at": "2026-12-19T17:24:59Z",
+      "opened_ms": 1797701099999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 46873.74964285714,
+      "reason": "SL",
+      "pnl": -106.83649521628178,
+      "r_multiple": -1.4032288066942118,
+      "closed_at": "2026-12-19T17:30:54Z",
+      "balance_after": 7414.732743503809
     }
   ],
   "created": "2026-12-08T11:45:35Z"
