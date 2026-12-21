@@ -1,5 +1,5 @@
 {
-  "balance": 7089.330150545324,
+  "balance": 7187.964963023553,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1127,30 +1127,7 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-21 08:19:59.999000+00:00",
     "BTCUSDT_15m_MOMENTUM_2026-12-21 08:29:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "f0a435",
-      "symbol": "BTCUSDT",
-      "timeframe": "15m",
-      "category": "Momentum",
-      "category_key": "MOMENTUM",
-      "rsi": 38.82623047509908,
-      "side": "SELL",
-      "signal_entry": 45588.49,
-      "entry": 45588.49,
-      "sl": 45835.746785714284,
-      "tp": 45217.60482142857,
-      "qty": 0.2832084494663324,
-      "notional": 12911.0455664114,
-      "risk": 70.02521090217209,
-      "fee_open": 6.4555227832057005,
-      "opened_at": "2026-12-21T08:29:59Z",
-      "opened_ms": 1797841799999,
-      "checked_until_ms": 1797847800000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -4391,6 +4368,33 @@
       "r_multiple": 1.158433800335033,
       "closed_at": "2026-12-21T09:01:03Z",
       "balance_after": 7089.330150545324
+    },
+    {
+      "id": "f0a435",
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 38.82623047509908,
+      "side": "SELL",
+      "signal_entry": 45588.49,
+      "entry": 45588.49,
+      "sl": 45835.746785714284,
+      "tp": 45217.60482142857,
+      "qty": 0.2832084494663324,
+      "notional": 12911.0455664114,
+      "risk": 70.02521090217209,
+      "fee_open": 6.4555227832057005,
+      "opened_at": "2026-12-21T08:29:59Z",
+      "opened_ms": 1797841799999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 45217.60482142857,
+      "reason": "TP",
+      "pnl": 92.17928969502336,
+      "r_multiple": 1.3163728963815813,
+      "closed_at": "2026-12-21T10:15:43Z",
+      "balance_after": 7187.964963023553
     }
   ],
   "created": "2026-12-08T11:45:35Z"
