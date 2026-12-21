@@ -32,6 +32,17 @@
   @keyframes pulse{70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
   button.icon{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:8px;width:34px;height:34px;font-size:16px}
 
+  .acc{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;margin:2px 0 6px}
+  .acc button{flex:1;background:none;border:none;color:var(--muted);font:inherit;font-size:13px;font-weight:600;padding:8px 4px;border-radius:9px}
+  .acc button.on{background:var(--panel2);color:var(--text);box-shadow:inset 0 0 0 1px #3a4458}
+  .acc button small{display:block;font-size:10.5px;font-weight:500;color:var(--dim);margin-top:1px}
+  .acc button.on small{color:var(--muted)}
+  .lot{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;border:1px solid var(--line);background:var(--panel2);border-radius:10px;padding:9px 11px;margin-bottom:7px;cursor:pointer}
+  .lot:last-child{margin-bottom:0}
+  .lot .sym{font-size:14px}
+  .lot .lv{font-size:11px;color:var(--muted);font-weight:500;margin-left:6px}
+  .lot .bar{grid-column:1/-1;margin:6px 0 2px}
+  .lot .levels{grid-column:1/-1}
   .hero{padding:10px 0 18px}
   .hero .label{font-size:13px;color:var(--muted)}
   .hero .bal{font-size:40px;font-weight:600;letter-spacing:-1px;margin:4px 0 6px}
@@ -117,6 +128,16 @@
   .tfs button{flex:1;background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:7px 0;font:inherit;font-size:13px;font-weight:600}
   .tfs button.on{background:var(--panel2);color:var(--accent);border-color:#3a4458}
   #cwrap{flex:1;min-height:0;position:relative;margin:0 8px}
+  .inds{display:flex;gap:6px;padding:0 16px 8px;overflow-x:auto;scrollbar-width:none}
+  .inds::-webkit-scrollbar{display:none}
+  .inds button{flex:none;display:flex;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:999px;padding:5px 10px;font:inherit;font-size:12px;font-weight:600}
+  .inds button i{width:10px;height:3px;border-radius:2px;display:block;opacity:.35}
+  .inds button.on{color:var(--text);border-color:#3a4458;background:var(--panel2)}
+  .inds button.on i{opacity:1}
+  #legend{position:absolute;left:8px;top:6px;z-index:3;pointer-events:none;font-family:var(--mono);font-size:10.5px;line-height:1.55;color:var(--muted);background:rgba(11,14,20,.72);border-radius:6px;padding:3px 6px;max-width:calc(100% - 80px)}
+  #legend span{white-space:nowrap;margin-right:8px}
+  #legend b{font-weight:600}
+  #rsiLbl{position:absolute;left:8px;z-index:3;pointer-events:none;font-family:var(--mono);font-size:10.5px;color:var(--muted);background:rgba(11,14,20,.9);border-radius:6px;padding:2px 6px;display:none}
   #cbox{position:absolute;inset:0}
   #cmsg{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:14px;pointer-events:none}
   .vinfo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:10px 16px calc(14px + env(safe-area-inset-bottom))}
@@ -141,6 +162,12 @@
     <button class="icon" id="cfgBtn" aria-label="Einstellungen">⚙</button>
   </div>
 </header>
+
+<nav class="acc" id="acc">
+  <button data-acc="signal">Signale<small>Signal-Bot</small></button>
+  <button data-acc="grid">Grid<small>Raster</small></button>
+  <button data-acc="meanrev">Mitte<small>Rückkehr</small></button>
+</nav>
 
 <div class="err" id="err"></div>
 
@@ -202,7 +229,13 @@
   <div class="tfs" id="vTfs">
     <button data-tf="1m">1m</button><button data-tf="5m">5m</button><button data-tf="15m">15m</button><button data-tf="1h">1h</button><button data-tf="4h">4h</button>
   </div>
-  <div id="cwrap"><div id="cbox"></div><div id="cmsg">Chart lädt…</div></div>
+  <div class="inds" id="vInds">
+    <button data-ind="ema200"><i style="background:#e6e9ef"></i>EMA 200</button>
+    <button data-ind="ema"><i style="background:#60a5fa"></i>EMA 9/21</button>
+    <button data-ind="bb"><i style="background:#c084fc"></i>Bollinger</button>
+    <button data-ind="rsi"><i style="background:#f0b90b"></i>RSI</button>
+  </div>
+  <div id="cwrap"><div id="cbox"></div><div id="legend"></div><div id="rsiLbl"></div><div id="cmsg">Chart lädt…</div></div>
   <div class="vinfo num" id="vInfo"></div>
 </div>
 
@@ -252,24 +285,45 @@
   };
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+  // ---------- Konten ----------
+  const ACC = {
+    signal:  {file:'paper_state.json', empty:'Der Bot wartet auf das nächste Signal deines Signal-Bots.'},
+    grid:    {file:'grid_state.json',  empty:'Noch keine Stufe gekauft. Der Grid-Bot kauft, sobald ein Kurs um eine Stufe fällt.'},
+    meanrev: {file:'mr_state.json',    empty:'Gerade ist kein Markt übertrieben. Der Bot wartet auf einen Kurs außerhalb der Bollinger-Bänder mit RSI unter 30 oder über 70.'},
+  };
+  let acc = store.get('ptb_acc', 'signal'); if (!ACC[acc]) acc = 'signal';
+  const isGrid = () => acc === 'grid';
+  function markAcc(){ $('acc').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.acc === acc)); }
+  markAcc();
+  $('acc').addEventListener('click', e => {
+    const b = e.target.closest('button[data-acc]'); if (!b || b.dataset.acc === acc) return;
+    acc = b.dataset.acc; store.set('ptb_acc', acc); markAcc();
+    state = null; histLimit = 10; $('equity').textContent = '…'; refreshAll();
+  });
+
   // ---------- Daten laden ----------
   async function loadState(){
+    const file = ACC[acc].file;
     const urls = [
-      `https://raw.githubusercontent.com/${repo}/${branch}/paper_state.json?t=${Date.now()}`,
-      `https://api.github.com/repos/${repo}/contents/paper_state.json?ref=${branch}`
+      `https://raw.githubusercontent.com/${repo}/${branch}/${file}?t=${Date.now()}`,
+      `https://api.github.com/repos/${repo}/contents/${file}?ref=${branch}`
     ];
     let lastErr;
     for (const u of urls){
       try {
         const r = await fetch(u, {cache:'no-store', headers: u.includes('api.github') ? {Accept:'application/vnd.github.raw+json'} : {}});
         if (!r.ok) throw new Error('HTTP ' + r.status);
-        state = await r.json();
+        const data = await r.json();
+        data.open = data.open || []; data.closed = data.closed || [];
+        state = data;
         lastLoad = new Date();
         showErr('');
         return true;
       } catch(e){ lastErr = e; }
     }
-    showErr(`Konto konnte nicht geladen werden (${esc(lastErr?.message)}).<br>Stimmt das Repo <b>${esc(repo)}</b>? Ist es öffentlich und liegt dort schon <code>paper_state.json</code>?`);
+    showErr(acc !== 'signal' && String(lastErr?.message).includes('404')
+      ? `Dieses Konto gibt es noch nicht. Es startet beim nächsten Lauf des Bots (spätestens in 5 Minuten).`
+      : `Konto konnte nicht geladen werden (${esc(lastErr?.message)}).<br>Stimmt das Repo <b>${esc(repo)}</b>? Ist es öffentlich und liegt dort schon <code>${esc(ACC[acc].file)}</code>?`);
     return false;
   }
 
@@ -316,14 +370,21 @@
     if (!state) return;
     let unreal = 0;
     state.open.forEach(p => { const u = unrealized(p); if (u != null) unreal += u; });
-    const equity = state.balance + unreal;
+    // Grid: Bargeld + eingesetztes Geld im Bestand + dessen Gewinn/Verlust
+    const invested = isGrid() ? state.open.reduce((a, p) => a + (p.notional || 0), 0) : 0;
+    const equity = state.balance + invested + unreal;
     const total = equity - state.start_balance;
 
     $('equity').textContent = money(equity);
     $('totalChip').className = 'chip num ' + cls(total);
     $('totalChip').textContent = `${money(total, true)}  ${pct(total / state.start_balance * 100)}`;
-    $('sub').innerHTML = `Kontostand ${money(state.balance)} · offen <span class="${cls(unreal)}">${money(unreal, true)}</span> · Risiko ${String(state.risk_percent).replace('.', ',')} %/Trade`;
-    $('paused').style.display = state.paused ? 'block' : 'none';
+    if (isGrid()){
+      const invest = state.open.reduce((a, p) => a + (p.notional || 0), 0);
+      $('sub').innerHTML = `Bargeld ${money(state.balance)} · im Bestand ${money(invest)} (<span class="${cls(unreal)}">${money(unreal, true)}</span>) · ${state.open.length} Stufen belegt`;
+    } else {
+      $('sub').innerHTML = `Kontostand ${money(state.balance)} · offen <span class="${cls(unreal)}">${money(unreal, true)}</span> · Risiko ${String(state.risk_percent ?? 1).replace('.', ',')} %/Trade`;
+    }
+    $('paused').style.display = acc === 'signal' && state.paused ? 'block' : 'none';
 
     const s = stats();
     $('kWin').textContent = s.win == null ? '–' : Math.round(s.win) + ' %';
@@ -402,9 +463,10 @@
     const o = state.open;
     $('openInfo').textContent = o.length ? o.length + ' offen' : '';
     if (!o.length){
-      $('open').innerHTML = `<div class="empty">Gerade keine offenen Trades.<br>Der Bot wartet auf das nächste Signal aus deinem Kanal.</div>`;
+      $('open').innerHTML = `<div class="empty">Gerade keine offenen Trades.<br>${ACC[acc].empty}</div>`;
       return;
     }
+    if (isGrid()){ renderLots(o); return; }
     $('open').innerHTML = o.map(p => {
       const cur = prices[p.symbol], u = unrealized(p);
       const r = u != null && p.risk ? u / p.risk : null;
@@ -433,10 +495,31 @@
     }).join('');
   }
 
+  // Grid: belegte Stufen kompakt, nach Markt und Stufe sortiert
+  function renderLots(o){
+    const sorted = o.slice().sort((a, b) => a.symbol.localeCompare(b.symbol) || a.level - b.level);
+    $('openInfo').textContent = o.length + ' Stufen belegt';
+    $('open').innerHTML = sorted.map(p => {
+      const cur = prices[p.symbol], u = unrealized(p);
+      const lo = p.entry - (p.tp - p.entry), hi = p.tp;          // eine Stufe darunter bis Verkaufsziel
+      const pos = v => Math.max(0, Math.min(100, (v - lo) / (hi - lo) * 100));
+      const lv = state.markets && state.markets[p.symbol] ? state.markets[p.symbol].levels : '';
+      return `<div class="lot" data-open="${esc(p.id)}">
+        <div><span class="sym">${esc(short(p.symbol))}</span><span class="lv">Stufe ${p.level}${lv ? '/' + lv : ''} · seit ${since(p.opened_at)}</span></div>
+        <div class="pnl num ${u == null ? '' : cls(u)}" style="font-size:14px">${u == null ? '…' : money(u, true)}</div>
+        <div class="bar">
+          <div class="mk" style="left:${pos(p.entry)}%"></div>
+          ${cur != null ? `<div class="cur" style="left:${pos(cur)}%;background:${u >= 0 ? 'var(--up)' : 'var(--down)'}"></div>` : ''}
+        </div>
+        <div class="levels num"><span>Kauf <b>${px(p.entry)}</b></span><span>${cur != null ? 'jetzt <b>' + px(cur) + '</b>' : ''}</span><span>Ziel <b>${px(p.tp)}</b></span></div>
+      </div>`;
+    }).join('');
+  }
+
   function renderMarkets(){
     const by = {};
     state.closed.forEach(c => {
-      const k = short(c.symbol) + '|' + c.category + ' ' + c.timeframe.toUpperCase();
+      const k = short(c.symbol) + '|' + c.category + (c.timeframe === 'grid' ? '' : ' ' + c.timeframe.toUpperCase());
       const s = by[k] ||= {n:0, w:0, p:0};
       s.n++; s.w += c.pnl > 0; s.p += c.pnl;
     });
@@ -460,9 +543,9 @@
     }
     $('hist').innerHTML = c.slice(0, histLimit).map(t => `<li class="click" data-closed="${esc(t.id)}">
       <div class="ic ${esc(t.reason)}">${label[t.reason] || '•'}</div>
-      <div><b>${esc(short(t.symbol))}</b> <span class="tag ${t.side === 'BUY' ? 'long' : 'short'}">${t.side === 'BUY' ? 'LONG' : 'SHORT'}</span>
-        <div class="meta num">${esc(t.timeframe.toUpperCase())} ${esc(t.category)} · ${when(t.closed_at)} · ${px(t.entry)} → ${px(t.exit)}</div></div>
-      <div class="pnl num ${cls(t.pnl)}">${money(t.pnl, true)}<small>${(t.r_multiple >= 0 ? '+' : '') + nf2.format(t.r_multiple)} R</small></div>
+      <div><b>${esc(short(t.symbol))}</b> <span class="tag ${t.side === 'BUY' ? 'long' : 'short'}">${t.timeframe === 'grid' ? 'GRID' : t.side === 'BUY' ? 'LONG' : 'SHORT'}</span>
+        <div class="meta num">${t.timeframe === 'grid' ? 'Stufe ' + t.level : esc(t.timeframe.toUpperCase()) + ' ' + esc(t.category)} · ${when(t.closed_at)} · ${px(t.entry)} → ${px(t.exit)}</div></div>
+      <div class="pnl num ${cls(t.pnl)}">${money(t.pnl, true)}<small>${t.r_multiple == null ? (t.timeframe === 'grid' ? 'Grid' : '') : (t.r_multiple >= 0 ? '+' : '') + nf2.format(t.r_multiple) + ' R'}</small></div>
     </li>`).join('');
     $('moreBtn').style.display = c.length > histLimit ? 'block' : 'none';
   }
@@ -484,7 +567,99 @@
   const TF_MS = {'1m':6e4, '5m':3e5, '15m':9e5, '1h':36e5, '4h':144e5};
   const TZ = -new Date().getTimezoneOffset() * 60;   // Chart in deiner Ortszeit anzeigen
   const KLINES = ['https://data-api.binance.vision/api/v3/klines', 'https://api.binance.com/api/v3/klines'];
-  const v = {trade:null, closed:false, tf:'5m', chart:null, series:null, ws:null, poll:null, last:null, token:0};
+  const v = {trade:null, closed:false, tf:'5m', chart:null, series:null, ws:null, poll:null, last:null, token:0,
+             bars:[], ind:null, show:{ema200:true, ema:true, bb:true, rsi:true}, rsiLines:[]};
+
+  // ---------- Indikatoren (gleiche Formeln/Einstellungen wie im Signal-Bot) ----------
+  const IND_COL = {ema200:'#e6e9ef', ema9:'#60a5fa', ema21:'#fb923c', bb:'#c084fc', rsi:'#f0b90b'};
+  function emaArr(vals, n){
+    const k = 2 / (n + 1), out = new Array(vals.length);
+    let e = vals[0];
+    for (let i = 0; i < vals.length; i++){ e = i ? vals[i] * k + e * (1 - k) : vals[0]; out[i] = e; }
+    return out;
+  }
+  function computeInd(bars){
+    const c = bars.map(b => b.close), n = c.length;
+    const ema200 = emaArr(c, 200), ema9 = emaArr(c, 9), ema21 = emaArr(c, 21);
+    const up = new Array(n).fill(null), mid = new Array(n).fill(null), lo = new Array(n).fill(null);
+    for (let i = 19; i < n; i++){
+      let sum = 0; for (let j = i - 19; j <= i; j++) sum += c[j];
+      const m = sum / 20; let sq = 0; for (let j = i - 19; j <= i; j++) sq += (c[j] - m) ** 2;
+      const sd = Math.sqrt(sq / 20);            // ddof=0 wie im Bot
+      mid[i] = m; up[i] = m + 2 * sd; lo[i] = m - 2 * sd;
+    }
+    const rsi = new Array(n).fill(null); let ag = null, al = null;
+    for (let i = 1; i < n; i++){                // Wilder-Glättung (ewm alpha=1/14) wie im Bot
+      const d = c[i] - c[i - 1], g = Math.max(d, 0), l = Math.max(-d, 0);
+      if (ag === null){ ag = g; al = l; } else { ag = ag + (g - ag) / 14; al = al + (l - al) / 14; }
+      rsi[i] = al === 0 ? (ag === 0 ? 50 : 100) : 100 - 100 / (1 + ag / al);
+    }
+    return {ema200, ema9, ema21, up, mid, lo, rsi};
+  }
+  // EMA 200 braucht ca. 200 Kerzen Vorlauf, sonst ist sie noch ungenau
+  const WARM = 200;
+  const pts = (bars, arr, from) => bars.map((b, i) => (i >= from && arr[i] != null) ? {time:b.time, value:arr[i]} : null).filter(Boolean);
+  function setIndData(){
+    if (!v.ind || !v.bars.length) return;
+    const I = computeInd(v.bars), b = v.bars, w = Math.min(WARM, Math.max(0, b.length - 50));
+    v.ind.ema200.setData(pts(b, I.ema200, w));
+    v.ind.ema9.setData(pts(b, I.ema9, 30));
+    v.ind.ema21.setData(pts(b, I.ema21, 30));
+    v.ind.bbU.setData(pts(b, I.up, 19)); v.ind.bbM.setData(pts(b, I.mid, 19)); v.ind.bbL.setData(pts(b, I.lo, 19));
+    v.ind.rsi.setData(pts(b, I.rsi, 15));
+    v.I = I;
+    applyShow();
+    legendAt(null);
+  }
+  function updateIndLast(){
+    if (!v.ind || !v.bars.length) return;
+    const I = computeInd(v.bars), i = v.bars.length - 1, t = v.bars[i].time;
+    const u = (s, val) => { if (val != null) s.update({time:t, value:val}); };
+    u(v.ind.ema200, I.ema200[i]); u(v.ind.ema9, I.ema9[i]); u(v.ind.ema21, I.ema21[i]);
+    u(v.ind.bbU, I.up[i]); u(v.ind.bbM, I.mid[i]); u(v.ind.bbL, I.lo[i]); u(v.ind.rsi, I.rsi[i]);
+    v.I = I;
+    if (!v.hover) legendAt(null);
+  }
+  function applyShow(){
+    if (!v.ind) return;
+    const S = v.show;
+    v.ind.ema200.applyOptions({visible:S.ema200});
+    v.ind.ema9.applyOptions({visible:S.ema}); v.ind.ema21.applyOptions({visible:S.ema});
+    [v.ind.bbU, v.ind.bbM, v.ind.bbL].forEach(x => x.applyOptions({visible:S.bb}));
+    v.ind.rsi.applyOptions({visible:S.rsi});
+    // Platz: Kerzen oben, RSI unten (oder Kerzen auf voller Höhe)
+    v.chart.priceScale('right').applyOptions({scaleMargins: S.rsi ? {top:0.07, bottom:0.36} : {top:0.08, bottom:0.08}});
+    $('vInds').querySelectorAll('button').forEach(b => b.classList.toggle('on', !!S[b.dataset.ind]));
+    positionRsiLabel();
+  }
+  function positionRsiLabel(){
+    const el = $('rsiLbl');
+    if (!v.show.rsi || !v.trade){ el.style.display = 'none'; return; }
+    el.style.display = 'block';
+    el.style.top = Math.round($('cwrap').clientHeight * 0.655) + 'px';
+  }
+  // Schwellen des RSI passend zur Strategie (aus dem Signal-Bot)
+  function rsiRule(t){
+    const k = catKey(t), buy = t.side === 'BUY';
+    if (k === 'RETEST')   return buy ? {lvl:40, txt:'RSI ≤ 40 nötig'} : {lvl:60, txt:'RSI ≥ 60 nötig'};
+    if (k === 'MOMENTUM') return buy ? {lvl:55, txt:'RSI ≥ 55 nötig'} : {lvl:45, txt:'RSI ≤ 45 nötig'};
+    if (k === 'BREAKOUT') return buy ? {lvl:60, txt:'RSI ≥ 60 nötig'} : {lvl:40, txt:'RSI ≤ 40 nötig'};
+    if (k === 'MEANREV')  return buy ? {lvl:30, txt:'RSI < 30 nötig'} : {lvl:70, txt:'RSI > 70 nötig'};
+    return null;
+  }
+  function legendAt(i){
+    if (!v.I || !v.bars.length){ $('legend').innerHTML = ''; return; }
+    if (i == null) i = v.bars.length - 1;
+    const I = v.I, f = x => x == null ? '–' : px(x), S = v.show, out = [];
+    if (S.ema200) out.push(`<span style="color:${IND_COL.ema200}">EMA200 <b>${f(I.ema200[i])}</b></span>`);
+    if (S.ema){ out.push(`<span style="color:${IND_COL.ema9}">EMA9 <b>${f(I.ema9[i])}</b></span>`);
+                out.push(`<span style="color:${IND_COL.ema21}">EMA21 <b>${f(I.ema21[i])}</b></span>`); }
+    if (S.bb) out.push(`<span style="color:${IND_COL.bb}">BB <b>${f(I.lo[i])}</b> – <b>${f(I.up[i])}</b></span>`);
+    $('legend').innerHTML = out.join(' ');
+    const r = rsiRule(v.trade), rv = I.rsi[i];
+    $('rsiLbl').innerHTML = `<span style="color:${IND_COL.rsi}">RSI 14 <b>${rv == null ? '–' : nf2.format(rv)}</b></span>` +
+      (r ? ` · <span class="muted">${r.txt}</span>` : '');
+  }
 
   const findTrade = (kind, id) => (kind === 'open' ? state.open : state.closed).find(t => t.id === id);
   const decimals = p => p < 10 ? 5 : p < 1000 ? 3 : 2;
@@ -501,6 +676,12 @@
     const b = e.target.closest('button[data-tf]'); if (!b || b.dataset.tf === v.tf) return;
     v.tf = b.dataset.tf; loadChart();
   });
+  $('vInds').addEventListener('click', e => {
+    const b = e.target.closest('button[data-ind]'); if (!b) return;
+    v.show[b.dataset.ind] = !v.show[b.dataset.ind];
+    applyShow(); legendAt(null);
+  });
+  window.addEventListener('resize', positionRsiLabel);
 
   const WHY = {
     'RETEST|BUY':'Aufwärtstrend (Kurs über EMA 200). Die Kerze hat das untere Bollinger-Band berührt und grün wieder darüber geschlossen = Abprall. RSI ≤ 40 = überverkauft.',
@@ -508,14 +689,26 @@
     'MOMENTUM|BUY':'Aufwärtstrend (Kurs über EMA 200). Die schnelle EMA 9 kreuzt die EMA 21 nach oben = Schwung dreht nach oben. RSI ≥ 55 bestätigt Stärke.',
     'MOMENTUM|SELL':'Abwärtstrend (Kurs unter EMA 200). Die schnelle EMA 9 kreuzt die EMA 21 nach unten = Schwung dreht nach unten. RSI ≤ 45 bestätigt Schwäche.',
     'BREAKOUT|BUY':'Aufwärtstrend (Kurs über EMA 200). Der Kurs bricht über das obere Bollinger-Band aus, RSI ≥ 60 bestätigt den Ausbruch.',
-    'BREAKOUT|SELL':'Abwärtstrend (Kurs unter EMA 200). Der Kurs bricht unter das untere Bollinger-Band aus, RSI ≤ 40 bestätigt den Ausbruch.'
+    'BREAKOUT|SELL':'Abwärtstrend (Kurs unter EMA 200). Der Kurs bricht unter das untere Bollinger-Band aus, RSI ≤ 40 bestätigt den Ausbruch.',
+    'GRID|BUY':'Der Kurs ist um eine Stufe gefallen. Der Grid-Bot kauft auf jeder Stufe einen festen Betrag und verkauft ihn wieder, sobald der Kurs eine Stufe höher steht.',
+    'MEANREV|BUY':'Der Kurs ist unter das untere Bollinger-Band gefallen und der RSI liegt unter 30 = stark überverkauft. Erwartet wird die Rückkehr zur Mittellinie.',
+    'MEANREV|SELL':'Der Kurs ist über das obere Bollinger-Band gestiegen und der RSI liegt über 70 = stark überkauft. Erwartet wird die Rückkehr zur Mittellinie.'
   };
-  const catKey = t => t.category_key || ({'re-test':'RETEST','momentum':'MOMENTUM','breakout':'BREAKOUT'}[(t.category || '').toLowerCase()] || '');
+  const catKey = t => t.category_key || ({'re-test':'RETEST','momentum':'MOMENTUM','breakout':'BREAKOUT','grid':'GRID'}[(t.category || '').toLowerCase()] || '');
   function whyHtml(t){
     const txt = WHY[catKey(t) + '|' + t.side];
     if (!txt) return '';
     const rsi = t.rsi != null ? ` (RSI war ${nf2.format(t.rsi)})` : '';
     const sl = catKey(t) === 'BREAKOUT' ? '2' : '1,5';
+    if (catKey(t) === 'GRID'){
+      const m = state.markets && state.markets[t.symbol];
+      return `<summary><b>💡 Warum dieser Kauf?</b> ${esc(txt)} <span class="muted">· mehr</span></summary>
+        <div class="rule">${m ? `Stufenabstand ${nf2.format(m.spacing)} %, ${m.levels} Stufen, je ${money(m.lot_usd)} pro Kauf. ` : ''}Es gibt keinen Stop Loss: Fällt der Kurs weiter, bleibt die Stufe im Bestand, bis er wieder steigt. Die gestrichelten Linien im Chart sind die Kaufstufen.</div>`;
+    }
+    if (catKey(t) === 'MEANREV'){
+      return `<summary><b>💡 Warum dieser Trade?</b> ${esc(txt)}${rsi} <span class="muted">· mehr</span></summary>
+        <div class="rule">Ziel = Mittellinie der Bollinger-Bänder beim Einstieg. Stop Loss = 2× ATR vom Einstieg, also bewusst weit, damit der Kurs Luft hat. Nach spätestens 8 Stunden wird zum Marktpreis geschlossen. Positionsgröße: ein Stop Loss kostet ${String(state.risk_percent ?? 1).replace('.', ',')} % des Kontos.</div>`;
+    }
     return `<summary><b>💡 Warum dieser Trade?</b> ${esc(txt)}${rsi} <span class="muted">· mehr</span></summary>
       <div class="rule">Stop Loss = ${sl}× ATR (die übliche Kerzengröße der letzten 14 Kerzen) vom Einstieg entfernt. Take Profit = 1,5× dieser Abstand (CRV 1:1,5). Positionsgröße: so gewählt, dass ein Stop Loss genau ${String(state.risk_percent).replace('.', ',')} % des Kontos kostet (plus Gebühren).</div>`;
   }
@@ -524,6 +717,11 @@
     const t = findTrade(kind, id); if (!t) return;
     v.trade = t; v.closed = kind === 'closed';
     v.tf = TF_MS[t.timeframe] ? t.timeframe : '5m';
+    // Standard: die Indikatoren der jeweiligen Strategie einschalten
+    const k = catKey(t);
+    v.show = k === 'GRID' ? {ema200:false, ema:false, bb:false, rsi:false}
+           : k === 'MEANREV' ? {ema200:false, ema:false, bb:true, rsi:true}
+           : {ema200:true, ema: k === 'MOMENTUM' || !k, bb: k !== 'MOMENTUM', rsi:true};
     v.last = v.closed ? t.exit : (prices[t.symbol] ?? null);
     $('view').classList.add('on');
     document.body.style.overflow = 'hidden';
@@ -536,7 +734,8 @@
     $('view').classList.remove('on');
     document.body.style.overflow = '';
     stopLive();
-    if (v.chart){ v.chart.remove(); v.chart = null; v.series = null; v.lines = null; }
+    if (v.chart){ v.chart.remove(); v.chart = null; v.series = null; v.lines = null; v.ind = null; v.rsiLines = []; }
+    v.bars = []; v.I = null; $('legend').innerHTML = ''; $('rsiLbl').style.display = 'none';
     v.trade = null;
   }
 
@@ -547,8 +746,9 @@
 
   function fillHeader(){
     const t = v.trade, long = t.side === 'BUY';
-    $('vSym').innerHTML = `${esc(short(t.symbol))}<span class="tag ${long ? 'long' : 'short'}">${long ? 'LONG' : 'SHORT'}</span>`;
-    $('vMeta').textContent = `${t.timeframe.toUpperCase()} ${t.category} · #${t.id}` +
+    const grid = t.timeframe === 'grid';
+    $('vSym').innerHTML = `${esc(short(t.symbol))}<span class="tag ${long ? 'long' : 'short'}">${grid ? 'GRID' : long ? 'LONG' : 'SHORT'}</span>`;
+    $('vMeta').textContent = `${grid ? 'Grid · Stufe ' + t.level : t.timeframe.toUpperCase() + ' ' + t.category} · #${t.id}` +
       (v.closed ? ` · geschlossen ${when(t.closed_at)}` : ` · seit ${since(t.opened_at)}`);
     $('vTfs').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.tf === v.tf));
     const w = whyHtml(t); const wEl = $('vWhy');
@@ -557,10 +757,10 @@
     const reason = {TP:'Take Profit', SL:'Stop Loss', ZEIT:'Zeitlimit', MANUELL:'Manuell'}[t.reason] || '';
     $('vInfo').innerHTML = `
       <div><div class="k">Einstieg</div><div class="v">${px(t.entry)}</div></div>
-      <div class="sl"><div class="k">Stop Loss</div><div class="v">${px(t.sl)}</div></div>
-      <div class="tp"><div class="k">Take Profit</div><div class="v">${px(t.tp)}</div></div>
+      <div class="sl"><div class="k">Stop Loss</div><div class="v">${t.sl == null ? 'keiner' : px(t.sl)}</div></div>
+      <div class="tp"><div class="k">${grid ? 'Verkaufsziel' : catKey(t) === 'MEANREV' ? 'Ziel (Mitte)' : 'Take Profit'}</div><div class="v">${px(t.tp)}</div></div>
       <div><div class="k">Größe</div><div class="v">${money(t.notional ?? t.qty * t.entry)}</div></div>
-      <div><div class="k">Risiko</div><div class="v">${money(t.risk)}</div></div>
+      <div><div class="k">${grid ? 'Stufe' : 'Risiko'}</div><div class="v">${grid ? t.level : t.risk == null ? '–' : money(t.risk)}</div></div>
       <div><div class="k">${v.closed ? 'Ausstieg' : 'Eröffnet'}</div><div class="v">${v.closed ? px(t.exit) + ' · ' + reason : when(t.opened_at)}</div></div>`;
     updateLive();
   }
@@ -575,14 +775,15 @@
     if (v.closed){ pnl = t.pnl; r = t.r_multiple; $('vPnlLbl').textContent = 'Ergebnis (inkl. Gebühren)'; }
     else if (p != null){
       pnl = (p - t.entry) * t.qty * (t.side === 'BUY' ? 1 : -1);
-      r = t.risk ? pnl / t.risk : 0;
+      r = t.risk ? pnl / t.risk : null;
       $('vPnlLbl').textContent = 'Offener Gewinn/Verlust';
     }
     $('vPnl').className = 'big num ' + (pnl == null ? '' : cls(pnl));
-    $('vPnl').innerHTML = pnl == null ? '–' : `${money(pnl, true)} <span style="font-size:13px">${(r >= 0 ? '+' : '') + nf2.format(r)} R</span>`;
+    $('vPnl').innerHTML = pnl == null ? '–' : `${money(pnl, true)}${r == null ? '' : ` <span style="font-size:13px">${(r >= 0 ? '+' : '') + nf2.format(r)} R</span>`}`;
     if (p != null && !v.closed){
-      const dSl = Math.abs(p - t.sl) / p * 100, dTp = Math.abs(t.tp - p) / p * 100;
-      $('vDist').innerHTML = `<span class="down">${nf2.format(dSl)} %</span> · <span class="up">${nf2.format(dTp)} %</span>`;
+      const dTp = Math.abs(t.tp - p) / p * 100;
+      $('vDist').innerHTML = t.sl == null ? `<span class="muted">kein SL</span> · <span class="up">${nf2.format(dTp)} %</span>`
+        : `<span class="down">${nf2.format(Math.abs(p - t.sl) / p * 100)} %</span> · <span class="up">${nf2.format(dTp)} %</span>`;
     } else $('vDist').textContent = v.closed ? '–' : '…';
   }
 
@@ -612,6 +813,22 @@
       upColor:'#22c55e', downColor:'#ef4444', borderVisible:false,
       wickUpColor:'#22c55e', wickDownColor:'#ef4444',
     });
+    const line = (color, extra) => v.chart.addLineSeries(Object.assign({color, lineWidth:1, priceLineVisible:false,
+      lastValueVisible:false, crosshairMarkerVisible:false}, extra || {}));
+    v.ind = {
+      bbU: line(IND_COL.bb), bbM: line(IND_COL.bb, {lineStyle:2}), bbL: line(IND_COL.bb),
+      ema200: line(IND_COL.ema200, {lineWidth:2}),
+      ema21: line(IND_COL.ema21), ema9: line(IND_COL.ema9),
+      rsi: line(IND_COL.rsi, {priceScaleId:'rsi', lineWidth:1.5, priceFormat:{type:'price', precision:0, minMove:1},
+        autoscaleInfoProvider: orig => { const r = orig(); const lo = r ? r.priceRange.minValue : 30, hi = r ? r.priceRange.maxValue : 70;
+          return {priceRange:{minValue:Math.min(25, lo), maxValue:Math.max(75, hi)}}; }}),
+    };
+    v.chart.priceScale('rsi').applyOptions({scaleMargins:{top:0.70, bottom:0.03}, borderVisible:false, visible:false});
+    v.chart.subscribeCrosshairMove(p => {
+      if (!p || !p.time || !v.bars.length){ v.hover = false; legendAt(null); return; }
+      const i = v.bars.findIndex(b => b.time === p.time);
+      v.hover = i >= 0; legendAt(i >= 0 ? i : null);
+    });
     return true;
   }
 
@@ -626,11 +843,13 @@
 
     const t = v.trade, tfMs = TF_MS[v.tf];
     const openMs = Date.parse(t.opened_at), closeMs = v.closed ? Date.parse(t.closed_at) : null;
-    let params = {};
+    // 1000 Kerzen laden: genug Vorlauf, damit die EMA 200 schon stimmt
+    let params = {limit:'1000'}, viewFrom = null, viewTo = null;
     if (v.closed){
       // ganzen Trade zeigen, mit etwas Vorlauf und Nachlauf
       const span = closeMs - openMs, pad = Math.max(span * 0.6, tfMs * 40);
-      params = {startTime: String(Math.floor(openMs - pad)), endTime: String(Math.ceil(closeMs + pad))};
+      viewFrom = openMs - pad; viewTo = Math.min(closeMs + pad, Date.now());
+      params = {limit:'1000', endTime: String(Math.ceil(viewTo))};
     }
     let raw;
     try { raw = await fetchKlines(t.symbol, v.tf, params); }
@@ -639,13 +858,31 @@
 
     const d = decimals(t.entry);
     v.series.applyOptions({priceFormat:{type:'price', precision:d, minMove: Math.pow(10, -d)}});
-    v.series.setData(raw.map(toBar));
+    v.bars = raw.map(toBar);
+    v.series.setData(v.bars);
+    setIndData();
     $('cmsg').style.display = 'none';
+
+    // RSI-Hilfslinien: Mitte 50 und die Schwelle der Strategie
+    v.rsiLines.forEach(l => { try { v.ind.rsi.removePriceLine(l); } catch {} });
+    const rr = rsiRule(t);
+    v.rsiLines = [v.ind.rsi.createPriceLine({price:50, color:'#3a4458', lineWidth:1, lineStyle:2, axisLabelVisible:false, title:''})];
+    if (rr) v.rsiLines.push(v.ind.rsi.createPriceLine({price:rr.lvl, color:IND_COL.rsi, lineWidth:1, lineStyle:2, axisLabelVisible:true, title:''}));
 
     // Linien für Einstieg, SL, TP (und Ausstieg)
     (v.lines || []).forEach(l => { try { v.series.removePriceLine(l); } catch {} });
     const L = (price, color, title, style) => v.series.createPriceLine({price, color, lineWidth:1, lineStyle:style, axisLabelVisible:true, title});
-    v.lines = [L(t.entry, '#f0b90b', 'Einstieg', 0), L(t.sl, '#ef4444', 'SL', 2), L(t.tp, '#22c55e', 'TP', 2)];
+    v.lines = [L(t.entry, '#f0b90b', t.timeframe === 'grid' ? 'Kauf' : 'Einstieg', 0), L(t.tp, '#22c55e', t.timeframe === 'grid' ? 'Ziel' : catKey(t) === 'MEANREV' ? 'Mitte' : 'TP', 2)];
+    if (t.sl != null) v.lines.push(L(t.sl, '#ef4444', 'SL', 2));
+    // Grid: alle Kaufstufen dieses Marktes als feine Linien
+    const gm = t.timeframe === 'grid' && state.markets && state.markets[t.symbol];
+    if (gm){
+      for (let i = 1; i <= gm.levels; i++){
+        const lvl = gm.anchor * Math.pow(1 - gm.spacing / 100, i);
+        if (Math.abs(lvl - t.entry) / t.entry < 1e-6) continue;
+        v.lines.push(v.series.createPriceLine({price:lvl, color:'rgba(96,165,250,.35)', lineWidth:1, lineStyle:3, axisLabelVisible:false, title:''}));
+      }
+    }
 
     // Markierungen: Einstieg (und Ausstieg)
     const barTime = ms => Math.floor(ms / tfMs) * tfMs / 1000 + TZ;
@@ -660,7 +897,9 @@
     v.series.setMarkers(marks);
 
     if (v.closed){
-      v.chart.timeScale().fitContent();
+      const bt = ms => Math.floor(ms / 1000) + TZ;
+      const first = v.bars.length ? v.bars[0].time : 0;
+      v.chart.timeScale().setVisibleRange({from: Math.max(first, bt(viewFrom)), to: bt(viewTo)});
     } else {
       const n = raw.length;
       v.chart.timeScale().setVisibleLogicalRange({from: Math.max(0, n - 90), to: n + 4});
@@ -672,7 +911,12 @@
 
   function onTick(k){
     if (!v.series || v.closed) return;
-    v.series.update(toBar(k));
+    const bar = toBar(k);
+    v.series.update(bar);
+    const L = v.bars[v.bars.length - 1];
+    if (L && L.time === bar.time) v.bars[v.bars.length - 1] = bar;
+    else if (!L || bar.time > L.time) v.bars.push(bar);
+    updateIndLast();
     v.last = +k[4];
     prices[v.trade.symbol] = v.last;
     updateLive();

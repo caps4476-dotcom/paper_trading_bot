@@ -16,7 +16,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: Repo auschecken
         uses: actions/checkout@v4
@@ -36,12 +36,19 @@ jobs:
           SIGNAL_CHANNEL_ID: ${{ secrets.SIGNAL_CHANNEL_ID }}
         run: python paper_bot.py
 
+      - name: Strategien ausführen (Grid + Rückkehr zur Mitte)
+        env:
+          PAPER_BOT_TOKEN: ${{ secrets.PAPER_BOT_TOKEN }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+        run: python strategies_bot.py
+
       - name: Kontostand speichern
         run: |
-          if [ -n "$(git status --porcelain paper_state.json)" ]; then
+          FILES="paper_state.json grid_state.json mr_state.json"
+          if [ -n "$(git status --porcelain -- $FILES)" ]; then
             git config user.name "paper-bot"
             git config user.email "actions@github.com"
-            git add paper_state.json
+            git add -- $FILES
             git commit -m "Paper-Konto aktualisiert [skip ci]"
             git push || (git pull --rebase && git push)
           fi
