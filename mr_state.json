@@ -1,7 +1,7 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 9988.46611672645,
+ "balance": 10132.54235927549,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
@@ -16,26 +16,6 @@
   }
  },
  "open": [
-  {
-   "id": "bdbf44",
-   "symbol": "ETHUSDT",
-   "side": "SELL",
-   "entry": 1505.12,
-   "sl": 1518.3014285714285,
-   "tp": 1485.386,
-   "qty": 7.586431126043154,
-   "notional": 11418.48921643007,
-   "risk": 100.0,
-   "fee_open": 5.709244608215036,
-   "rsi": 70.15,
-   "band": 1497.6710875454755,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-22T02:44:59Z",
-   "opened_ms": 1797907499999,
-   "checked_until_ms": 1797916800000
-  },
   {
    "id": "4c7f08",
    "symbol": "BTCUSDT",
@@ -54,8 +34,34 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-22T03:14:59Z",
    "opened_ms": 1797909299999,
-   "checked_until_ms": 1797916800000
+   "checked_until_ms": 1797917100000
   }
  ],
- "closed": []
+ "closed": [
+  {
+   "id": "bdbf44",
+   "symbol": "ETHUSDT",
+   "side": "SELL",
+   "entry": 1505.12,
+   "sl": 1518.3014285714285,
+   "tp": 1485.386,
+   "qty": 7.586431126043154,
+   "notional": 11418.48921643007,
+   "risk": 100.0,
+   "fee_open": 5.709244608215036,
+   "rsi": 70.15,
+   "band": 1497.6710875454755,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-22T02:44:59Z",
+   "opened_ms": 1797907499999,
+   "exit": 1485.386,
+   "pnl": 138.3669979408256,
+   "reason": "TP",
+   "closed_at": "2026-12-22T05:22:59Z",
+   "r_multiple": 1.383669979408256,
+   "balance_after": 10132.54235927549
+  }
+ ]
 }
