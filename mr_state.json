@@ -1,18 +1,18 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10300.610327332819,
+ "balance": 10188.936561980105,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1797971399999
+   "last_candle_ms": 1797972299999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1797971399999
+   "last_candle_ms": 1797972299999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1797971399999
+   "last_candle_ms": 1797972299999
   }
  },
  "open": [
@@ -34,27 +34,27 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-22T20:29:59Z",
    "opened_ms": 1797971399999,
-   "checked_until_ms": 1797972000000
+   "checked_until_ms": 1797972300000
   },
   {
-   "id": "bafc99",
+   "id": "bf4359",
    "symbol": "ETHUSDT",
    "side": "SELL",
-   "entry": 1507.7,
-   "sl": 1524.2657142857142,
-   "tp": 1472.8274999999999,
-   "qty": 6.220860595174851,
-   "notional": 9379.191519345122,
-   "risk": 103.05299923092493,
-   "fee_open": 4.689595759672561,
-   "rsi": 73.95,
-   "band": 1493.2167852989014,
+   "entry": 1518.26,
+   "sl": 1538.2042857142858,
+   "tp": 1474.9489999999998,
+   "qty": 5.110644899426852,
+   "notional": 7759.287725003812,
+   "risk": 101.92816205842605,
+   "fee_open": 3.879643862501906,
+   "rsi": 77.39,
+   "band": 1503.3873423567547,
    "timeframe": "15m",
    "category": "Rückkehr zur Mitte",
    "category_key": "MEANREV",
-   "opened_at": "2026-12-22T20:29:59Z",
-   "opened_ms": 1797971399999,
-   "checked_until_ms": 1797972000000
+   "opened_at": "2026-12-22T20:44:59Z",
+   "opened_ms": 1797972299999,
+   "checked_until_ms": 1797972300000
   }
  ],
  "closed": [
@@ -132,6 +132,31 @@
    "closed_at": "2026-12-22T13:59:59Z",
    "r_multiple": 0.2645797101449196,
    "balance_after": 10310.332785633038
+  },
+  {
+   "id": "bafc99",
+   "symbol": "ETHUSDT",
+   "side": "SELL",
+   "entry": 1507.7,
+   "sl": 1524.2657142857142,
+   "tp": 1472.8274999999999,
+   "qty": 6.220860595174851,
+   "notional": 9379.191519345122,
+   "risk": 103.05299923092493,
+   "fee_open": 4.689595759672561,
+   "rsi": 73.95,
+   "band": 1493.2167852989014,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-22T20:29:59Z",
+   "opened_ms": 1797971399999,
+   "exit": 1524.2657142857142,
+   "pnl": -112.4837172498851,
+   "reason": "SL",
+   "closed_at": "2026-12-22T20:41:59Z",
+   "r_multiple": -1.0915132804415277,
+   "balance_after": 10192.816205842606
   }
  ]
 }
