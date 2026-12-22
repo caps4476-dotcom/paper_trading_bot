@@ -34,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-22T21:29:59Z",
    "opened_ms": 1797974999999,
-   "checked_until_ms": 1797976200000
+   "checked_until_ms": 1797976500000
   },
   {
    "id": "cf286c",
@@ -54,7 +54,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-22T21:29:59Z",
    "opened_ms": 1797974999999,
-   "checked_until_ms": 1797976200000
+   "checked_until_ms": 1797976500000
   }
  ],
  "closed": [
