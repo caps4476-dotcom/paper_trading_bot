@@ -1,5 +1,5 @@
 {
-  "balance": 7021.606877071216,
+  "balance": 6948.88968678424,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1133,30 +1133,7 @@
     "BTCUSDT_15m_MOMENTUM_2026-12-22 01:44:59.999000+00:00",
     "EURUSDT_15m_RETEST_2026-12-22 02:14:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "135a3d",
-      "symbol": "EURUSDT",
-      "timeframe": "15m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 36.36985050970905,
-      "side": "BUY",
-      "signal_entry": 1.07,
-      "entry": 1.07,
-      "sl": 1.069432142857143,
-      "tp": 1.0708517857142859,
-      "qty": 65952.25545551324,
-      "notional": 70568.91333739916,
-      "risk": 37.45145934795065,
-      "fee_open": 35.28445666869958,
-      "opened_at": "2026-12-22T02:14:59Z",
-      "opened_ms": 1797905699999,
-      "checked_until_ms": 1797915900000,
-      "source": "Signal-Bot",
-      "capped": true
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -4559,6 +4536,33 @@
       "r_multiple": -1.2158894701090461,
       "closed_at": "2026-12-22T01:50:41Z",
       "balance_after": 7056.891333739916
+    },
+    {
+      "id": "135a3d",
+      "symbol": "EURUSDT",
+      "timeframe": "15m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 36.36985050970905,
+      "side": "BUY",
+      "signal_entry": 1.07,
+      "entry": 1.07,
+      "sl": 1.069432142857143,
+      "tp": 1.0708517857142859,
+      "qty": 65952.25545551324,
+      "notional": 70568.91333739916,
+      "risk": 37.45145934795065,
+      "fee_open": 35.28445666869958,
+      "opened_at": "2026-12-22T02:14:59Z",
+      "opened_ms": 1797905699999,
+      "source": "Signal-Bot",
+      "capped": true,
+      "exit": 1.069432142857143,
+      "reason": "SL",
+      "pnl": -108.00164695567585,
+      "r_multiple": -2.8837767295598247,
+      "closed_at": "2026-12-22T05:10:41Z",
+      "balance_after": 6948.88968678424
     }
   ],
   "created": "2026-12-08T11:45:35Z"
