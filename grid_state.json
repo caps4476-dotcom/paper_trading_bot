@@ -1,7 +1,7 @@
 {
  "strategy": "grid",
  "start_balance": 10000.0,
- "balance": 7373.083063717208,
+ "balance": 7707.756514303473,
  "created": "2026-12-21T18:01:23Z",
  "markets": {
   "BTCUSDT": {
@@ -9,44 +9,27 @@
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 49102.115876142525,
-   "checked_until_ms": 1798059660000,
-   "last_price": 47137.71
+   "checked_until_ms": 1798059900000,
+   "last_price": 47094.61
   },
   "ETHUSDT": {
    "spacing": 1.2,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 1571.7424066787787,
-   "checked_until_ms": 1798059660000,
-   "last_price": 1522.59
+   "checked_until_ms": 1798059900000,
+   "last_price": 1521.31
   },
   "PAXGUSDT": {
    "spacing": 0.5,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 3603.2,
-   "checked_until_ms": 1798059660000,
-   "last_price": 3601.87
+   "checked_until_ms": 1798059900000,
+   "last_price": 3604.4
   }
  },
  "open": [
-  {
-   "id": "c0aa88",
-   "symbol": "PAXGUSDT",
-   "side": "BUY",
-   "level": 1,
-   "entry": 3585.1839999999997,
-   "qty": 0.09292874972851232,
-   "notional": 333.33333333333337,
-   "fee_open": 0.16666666666666669,
-   "tp": 3603.2,
-   "sl": null,
-   "timeframe": "grid",
-   "category": "Grid",
-   "category_key": "GRID",
-   "opened_at": "2026-12-22T15:53:59Z",
-   "opened_ms": 1797954839999
-  },
   {
    "id": "7fb07b",
    "symbol": "BTCUSDT",
@@ -488,6 +471,29 @@
    "reason": "TP",
    "closed_at": "2026-12-23T20:00:59Z",
    "fees": 0.33493265993265997,
+   "r_multiple": null
+  },
+  {
+   "id": "c0aa88",
+   "symbol": "PAXGUSDT",
+   "side": "BUY",
+   "level": 1,
+   "entry": 3585.1839999999997,
+   "qty": 0.09292874972851232,
+   "notional": 333.33333333333337,
+   "fee_open": 0.16666666666666669,
+   "tp": 3603.2,
+   "sl": null,
+   "timeframe": "grid",
+   "category": "Grid",
+   "category_key": "GRID",
+   "opened_at": "2026-12-22T15:53:59Z",
+   "opened_ms": 1797954839999,
+   "exit": 3603.2,
+   "pnl": 1.340117252931293,
+   "reason": "TP",
+   "closed_at": "2026-12-23T21:01:59Z",
+   "fees": 0.3340871021775545,
    "r_multiple": null
   }
  ]
