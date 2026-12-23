@@ -34,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-23T14:44:59Z",
    "opened_ms": 1798037099999,
-   "checked_until_ms": 1798040700000
+   "checked_until_ms": 1798041000000
   },
   {
    "id": "aac65c",
@@ -54,7 +54,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-23T15:29:59Z",
    "opened_ms": 1798039799999,
-   "checked_until_ms": 1798040700000
+   "checked_until_ms": 1798041000000
   }
  ],
  "closed": [
