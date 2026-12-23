@@ -1,5 +1,5 @@
 {
-  "balance": 6904.545268031709,
+  "balance": 6840.701719091326,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1162,31 +1162,9 @@
       "fee_open": 6.279434082269299,
       "opened_at": "2026-12-23T02:14:59Z",
       "opened_ms": 1797992099999,
-      "checked_until_ms": 1797993900000,
+      "checked_until_ms": 1797994200000,
       "source": "Signal-Bot",
       "capped": false
-    },
-    {
-      "id": "f2bfad",
-      "symbol": "EURUSDT",
-      "timeframe": "15m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 39.33409084922655,
-      "side": "BUY",
-      "signal_entry": 1.0708,
-      "entry": 1.0708,
-      "sl": 1.07035,
-      "tp": 1.071475,
-      "qty": 64804.272276884134,
-      "notional": 69392.41475408753,
-      "risk": 29.16192252460184,
-      "fee_open": 34.69620737704376,
-      "opened_at": "2026-12-23T02:14:59Z",
-      "opened_ms": 1797992099999,
-      "checked_until_ms": 1797993900000,
-      "source": "Signal-Bot",
-      "capped": true
     }
   ],
   "closed": [
@@ -4834,6 +4812,33 @@
       "r_multiple": -1.1954470441525784,
       "closed_at": "2026-12-23T02:05:36Z",
       "balance_after": 6945.520909491022
+    },
+    {
+      "id": "f2bfad",
+      "symbol": "EURUSDT",
+      "timeframe": "15m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 39.33409084922655,
+      "side": "BUY",
+      "signal_entry": 1.0708,
+      "entry": 1.0708,
+      "sl": 1.07035,
+      "tp": 1.071475,
+      "qty": 64804.272276884134,
+      "notional": 69392.41475408753,
+      "risk": 29.16192252460184,
+      "fee_open": 34.69620737704376,
+      "opened_at": "2026-12-23T02:14:59Z",
+      "opened_ms": 1797992099999,
+      "source": "Signal-Bot",
+      "capped": true,
+      "exit": 1.07035,
+      "reason": "SL",
+      "pnl": -98.53975631742708,
+      "r_multiple": -3.379055555555231,
+      "closed_at": "2026-12-23T02:50:45Z",
+      "balance_after": 6840.701719091326
     }
   ],
   "created": "2026-12-08T11:45:35Z"
