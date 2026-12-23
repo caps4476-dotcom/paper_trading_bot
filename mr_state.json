@@ -1,21 +1,42 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10093.13917433857,
+ "balance": 10086.863881372346,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798063199999
+   "last_candle_ms": 1798064099999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798063199999
+   "last_candle_ms": 1798064099999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798063199999
+   "last_candle_ms": 1798064099999
   }
  },
- "open": [],
+ "open": [
+  {
+   "id": "98158a",
+   "symbol": "ETHUSDT",
+   "side": "SELL",
+   "entry": 1533.74,
+   "sl": 1546.0742857142857,
+   "tp": 1516.7565,
+   "qty": 8.182994466107278,
+   "notional": 12550.585932447377,
+   "risk": 100.93139174338569,
+   "fee_open": 6.275292966223689,
+   "rsi": 71.44,
+   "band": 1527.0989644548579,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-23T22:14:59Z",
+   "opened_ms": 1798064099999,
+   "checked_until_ms": 1798064100000
+  }
+ ],
  "closed": [
   {
    "id": "bdbf44",
