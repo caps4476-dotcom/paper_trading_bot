@@ -1,9 +1,9 @@
 {
-  "balance": 6945.520909491022,
+  "balance": 6904.545268031709,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349528,
+  "telegram_offset": 644349530,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1139,9 +1139,56 @@
     "PAXGUSDT_15m_RETEST_2026-12-22 15:14:59.999000+00:00",
     "BTCUSDT_15m_MOMENTUM_2026-12-22 17:14:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-22 18:44:59.999000+00:00",
-    "BTCUSDT_5m_RETEST_2026-12-23 01:44:59.999000+00:00"
+    "BTCUSDT_5m_RETEST_2026-12-23 01:44:59.999000+00:00",
+    "BTCUSDT_5m_RETEST_2026-12-23 02:14:59.999000+00:00",
+    "EURUSDT_15m_RETEST_2026-12-23 02:14:59.999000+00:00"
   ],
-  "open": [],
+  "open": [
+    {
+      "id": "955f74",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 30.364855466157408,
+      "side": "BUY",
+      "signal_entry": 46939.56,
+      "entry": 46939.56,
+      "sl": 46679.966785714285,
+      "tp": 47328.94982142857,
+      "qty": 0.2675540240372641,
+      "notional": 12558.868164538599,
+      "risk": 69.45520909491023,
+      "fee_open": 6.279434082269299,
+      "opened_at": "2026-12-23T02:14:59Z",
+      "opened_ms": 1797992099999,
+      "checked_until_ms": 1797992400000,
+      "source": "Signal-Bot",
+      "capped": false
+    },
+    {
+      "id": "f2bfad",
+      "symbol": "EURUSDT",
+      "timeframe": "15m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 39.33409084922655,
+      "side": "BUY",
+      "signal_entry": 1.0708,
+      "entry": 1.0708,
+      "sl": 1.07035,
+      "tp": 1.071475,
+      "qty": 64804.272276884134,
+      "notional": 69392.41475408753,
+      "risk": 29.16192252460184,
+      "fee_open": 34.69620737704376,
+      "opened_at": "2026-12-23T02:14:59Z",
+      "opened_ms": 1797992099999,
+      "checked_until_ms": 1797992400000,
+      "source": "Signal-Bot",
+      "capped": true
+    }
+  ],
   "closed": [
     {
       "id": "a63dc7",
