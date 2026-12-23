@@ -1,7 +1,7 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 9828.286186401756,
+ "balance": 9959.234234128482,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
@@ -34,27 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-23T14:44:59Z",
    "opened_ms": 1798037099999,
-   "checked_until_ms": 1798046400000
-  },
-  {
-   "id": "aac65c",
-   "symbol": "BTCUSDT",
-   "side": "BUY",
-   "entry": 46349.3,
-   "sl": 45851.658571428576,
-   "tp": 47035.545999999995,
-   "qty": 0.19758936226316534,
-   "notional": 9158.12862834413,
-   "risk": 98.32865250715928,
-   "fee_open": 4.579064314172065,
-   "rsi": 22.38,
-   "band": 46401.58681114317,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-23T15:29:59Z",
-   "opened_ms": 1798039799999,
-   "checked_until_ms": 1798046400000
+   "checked_until_ms": 1798046700000
   }
  ],
  "closed": [
@@ -357,6 +337,31 @@
    "closed_at": "2026-12-23T15:19:59Z",
    "r_multiple": -1.1159883552401446,
    "balance_after": 9832.865250715928
+  },
+  {
+   "id": "aac65c",
+   "symbol": "BTCUSDT",
+   "side": "BUY",
+   "entry": 46349.3,
+   "sl": 45851.658571428576,
+   "tp": 47035.545999999995,
+   "qty": 0.19758936226316534,
+   "notional": 9158.12862834413,
+   "risk": 98.32865250715928,
+   "fee_open": 4.579064314172065,
+   "rsi": 22.38,
+   "band": 46401.58681114317,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-23T15:29:59Z",
+   "opened_ms": 1798039799999,
+   "exit": 47035.545999999995,
+   "pnl": 126.36898341255463,
+   "reason": "TP",
+   "closed_at": "2026-12-23T17:24:59Z",
+   "r_multiple": 1.2851694820424162,
+   "balance_after": 9959.234234128482
   }
  ]
 }
