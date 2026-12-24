@@ -1,21 +1,42 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10219.633962864513,
+ "balance": 10210.272565930649,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798090199999
+   "last_candle_ms": 1798091099999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798090199999
+   "last_candle_ms": 1798091099999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798090199999
+   "last_candle_ms": 1798091099999
   }
  },
- "open": [],
+ "open": [
+  {
+   "id": "795793",
+   "symbol": "BTCUSDT",
+   "side": "SELL",
+   "entry": 47576.81,
+   "sl": 47836.502857142856,
+   "tp": 47192.869000000006,
+   "qty": 0.3935277263803454,
+   "notional": 18722.79386772968,
+   "risk": 102.19633962864513,
+   "fee_open": 9.36139693386484,
+   "rsi": 70.06,
+   "band": 47444.37422069333,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-24T05:44:59Z",
+   "opened_ms": 1798091099999,
+   "checked_until_ms": 1798091100000
+  }
+ ],
  "closed": [
   {
    "id": "bdbf44",
