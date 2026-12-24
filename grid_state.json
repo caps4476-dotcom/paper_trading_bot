@@ -1,7 +1,7 @@
 {
  "strategy": "grid",
  "start_balance": 10000.0,
- "balance": 8384.87613902573,
+ "balance": 8721.920757784164,
  "created": "2026-12-21T18:01:23Z",
  "markets": {
   "BTCUSDT": {
@@ -9,24 +9,24 @@
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 49102.115876142525,
-   "checked_until_ms": 1798096800000,
-   "last_price": 47740.67
+   "checked_until_ms": 1798097100000,
+   "last_price": 47824.44
   },
   "ETHUSDT": {
    "spacing": 1.2,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 1571.7424066787787,
-   "checked_until_ms": 1798096800000,
-   "last_price": 1544.85
+   "checked_until_ms": 1798097100000,
+   "last_price": 1551.59
   },
   "PAXGUSDT": {
    "spacing": 0.5,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 3621.2159999999994,
-   "checked_until_ms": 1798096800000,
-   "last_price": 3628.88
+   "checked_until_ms": 1798097100000,
+   "last_price": 3631.77
   }
  },
  "open": [
@@ -91,23 +91,6 @@
    "notional": 333.33333333333337,
    "fee_open": 0.16666666666666669,
    "tp": 48124.983770207284,
-   "sl": null,
-   "timeframe": "grid",
-   "category": "Grid",
-   "category_key": "GRID",
-   "opened_at": "2026-12-23T00:23:59Z",
-   "opened_ms": 1797985439999
-  },
-  {
-   "id": "32ef0e",
-   "symbol": "ETHUSDT",
-   "side": "BUY",
-   "level": 2,
-   "entry": 1534.2469198250499,
-   "qty": 0.2171532250523649,
-   "notional": 333.33333333333337,
-   "fee_open": 0.16666666666666669,
-   "tp": 1552.8814977986333,
    "sl": null,
    "timeframe": "grid",
    "category": "Grid",
@@ -529,6 +512,29 @@
    "reason": "TP",
    "closed_at": "2026-12-24T05:51:59Z",
    "fees": 0.33493265993265997,
+   "r_multiple": null
+  },
+  {
+   "id": "32ef0e",
+   "symbol": "ETHUSDT",
+   "side": "BUY",
+   "level": 2,
+   "entry": 1534.2469198250499,
+   "qty": 0.2171532250523649,
+   "notional": 333.33333333333337,
+   "fee_open": 0.16666666666666669,
+   "tp": 1552.8814977986333,
+   "sl": null,
+   "timeframe": "grid",
+   "category": "Grid",
+   "category_key": "GRID",
+   "opened_at": "2026-12-23T00:23:59Z",
+   "opened_ms": 1797985439999,
+   "exit": 1552.8814977986333,
+   "pnl": 3.7112854251011527,
+   "reason": "TP",
+   "closed_at": "2026-12-24T07:21:59Z",
+   "fees": 0.3352732793522267,
    "r_multiple": null
   }
  ]
