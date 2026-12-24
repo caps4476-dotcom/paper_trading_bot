@@ -1,5 +1,5 @@
 {
-  "balance": 5659.535133592689,
+  "balance": 5685.356818368298,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1161,30 +1161,7 @@
     "PAXGUSDT_5m_RETEST_2026-12-24 12:14:59.999000+00:00",
     "PAXGUSDT_5m_RETEST_2026-12-24 12:54:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "cb9320",
-      "symbol": "PAXGUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 33.1220056085549,
-      "side": "BUY",
-      "signal_entry": 3615.22,
-      "entry": 3615.22,
-      "sl": 3612.9196428571427,
-      "tp": 3618.6705357142855,
-      "qty": 15.733413204828112,
-      "notional": 56879.75008635868,
-      "risk": 36.19246944724916,
-      "fee_open": 28.439875043179345,
-      "opened_at": "2026-12-24T12:54:59Z",
-      "opened_ms": 1798116899999,
-      "checked_until_ms": 1798117260000,
-      "source": "Signal-Bot",
-      "capped": true
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -5343,6 +5320,33 @@
       "r_multiple": -2.4461986575263746,
       "closed_at": "2026-12-24T12:50:44Z",
       "balance_after": 5687.975008635868
+    },
+    {
+      "id": "cb9320",
+      "symbol": "PAXGUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 33.1220056085549,
+      "side": "BUY",
+      "signal_entry": 3615.22,
+      "entry": 3615.22,
+      "sl": 3612.9196428571427,
+      "tp": 3618.6705357142855,
+      "qty": 15.733413204828112,
+      "notional": 56879.75008635868,
+      "risk": 36.19246944724916,
+      "fee_open": 28.439875043179345,
+      "opened_at": "2026-12-24T12:54:59Z",
+      "opened_ms": 1798116899999,
+      "source": "Signal-Bot",
+      "capped": true,
+      "exit": 3618.6705357142855,
+      "reason": "TP",
+      "pnl": -2.6181902675703874,
+      "r_multiple": -0.07234074677845408,
+      "closed_at": "2026-12-24T13:05:39Z",
+      "balance_after": 5685.356818368298
     }
   ],
   "created": "2026-12-08T11:45:35Z"
