@@ -6,13 +6,13 @@
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798140599999
+   "last_candle_ms": 1798141499999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798140599999
+   "last_candle_ms": 1798141499999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798140599999
+   "last_candle_ms": 1798141499999
   }
  },
  "open": [
@@ -34,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-24T19:14:59Z",
    "opened_ms": 1798139699999,
-   "checked_until_ms": 1798141200000
+   "checked_until_ms": 1798141500000
   }
  ],
  "closed": [
