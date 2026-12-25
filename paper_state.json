@@ -1,5 +1,5 @@
 {
-  "balance": 5481.817193017792,
+  "balance": 5449.122438226237,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1171,30 +1171,7 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-25 07:54:59.999000+00:00",
     "PAXGUSDT_5m_RETEST_2026-12-25 08:19:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "046d81",
-      "symbol": "PAXGUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 63.86283212176411,
-      "side": "SELL",
-      "signal_entry": 3613.76,
-      "entry": 3613.76,
-      "sl": 3614.0975000000003,
-      "tp": 3613.25375,
-      "qty": 15.245517170711967,
-      "notional": 55093.64013083208,
-      "risk": 5.145362045116675,
-      "fee_open": 27.546820065416043,
-      "opened_at": "2026-12-25T08:19:59Z",
-      "opened_ms": 1798186799999,
-      "checked_until_ms": 1798187100000,
-      "source": "Signal-Bot",
-      "capped": true
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -5623,6 +5600,33 @@
       "r_multiple": -1.2194678136500614,
       "closed_at": "2026-12-25T08:01:14Z",
       "balance_after": 5509.364013083208
+    },
+    {
+      "id": "046d81",
+      "symbol": "PAXGUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 63.86283212176411,
+      "side": "SELL",
+      "signal_entry": 3613.76,
+      "entry": 3613.76,
+      "sl": 3614.0975000000003,
+      "tp": 3613.25375,
+      "qty": 15.245517170711967,
+      "notional": 55093.64013083208,
+      "risk": 5.145362045116675,
+      "fee_open": 27.546820065416043,
+      "opened_at": "2026-12-25T08:19:59Z",
+      "opened_ms": 1798186799999,
+      "source": "Signal-Bot",
+      "capped": true,
+      "exit": 3614.0975000000003,
+      "reason": "SL",
+      "pnl": -60.241574856971326,
+      "r_multiple": -11.707937037034155,
+      "closed_at": "2026-12-25T08:29:11Z",
+      "balance_after": 5449.122438226237
     }
   ],
   "created": "2026-12-08T11:45:35Z"
