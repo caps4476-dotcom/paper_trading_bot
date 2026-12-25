@@ -1,7 +1,7 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10107.759137539419,
+ "balance": 10209.157414791087,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
@@ -16,26 +16,6 @@
   }
  },
  "open": [
-  {
-   "id": "c7b478",
-   "symbol": "BTCUSDT",
-   "side": "SELL",
-   "entry": 50374.99,
-   "sl": 50907.46428571428,
-   "tp": 49822.044,
-   "qty": 0.19202947053948674,
-   "notional": 9673.48265813194,
-   "risk": 102.25075516160527,
-   "fee_open": 4.83674132906597,
-   "rsi": 71.54,
-   "band": 50272.55916606658,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-25T09:59:59Z",
-   "opened_ms": 1798192799999,
-   "checked_until_ms": 1798203660000
-  },
   {
    "id": "45bff2",
    "symbol": "ETHUSDT",
@@ -54,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-25T10:29:59Z",
    "opened_ms": 1798194599999,
-   "checked_until_ms": 1798203660000
+   "checked_until_ms": 1798203900000
   }
  ],
  "closed": [
@@ -682,6 +662,31 @@
    "closed_at": "2026-12-25T10:25:59Z",
    "r_multiple": -1.1051499343216342,
    "balance_after": 10112.53026844568
+  },
+  {
+   "id": "c7b478",
+   "symbol": "BTCUSDT",
+   "side": "SELL",
+   "entry": 50374.99,
+   "sl": 50907.46428571428,
+   "tp": 49822.044,
+   "qty": 0.19202947053948674,
+   "notional": 9673.48265813194,
+   "risk": 102.25075516160527,
+   "fee_open": 4.83674132906597,
+   "rsi": 71.54,
+   "band": 50272.55916606658,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-25T09:59:59Z",
+   "opened_ms": 1798192799999,
+   "exit": 49822.044,
+   "pnl": 96.56153592260284,
+   "reason": "TP",
+   "closed_at": "2026-12-25T13:01:59Z",
+   "r_multiple": 0.9443601249691435,
+   "balance_after": 10209.157414791087
   }
  ]
 }
