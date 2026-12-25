@@ -9,24 +9,24 @@
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 49593.13703490395,
-   "checked_until_ms": 1798177500000,
-   "last_price": 49738.32
+   "checked_until_ms": 1798177800000,
+   "last_price": 49742.42
   },
   "ETHUSDT": {
    "spacing": 1.2,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 1590.6033155589241,
-   "checked_until_ms": 1798177500000,
-   "last_price": 1575.11
+   "checked_until_ms": 1798177800000,
+   "last_price": 1575.06
   },
   "PAXGUSDT": {
    "spacing": 0.5,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 3621.2159999999994,
-   "checked_until_ms": 1798177500000,
-   "last_price": 3614.09
+   "checked_until_ms": 1798177800000,
+   "last_price": 3614.04
   }
  },
  "open": [
