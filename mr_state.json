@@ -6,13 +6,13 @@
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798167599999
+   "last_candle_ms": 1798168499999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798167599999
+   "last_candle_ms": 1798168499999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798167599999
+   "last_candle_ms": 1798168499999
   }
  },
  "open": [],
