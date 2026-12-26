@@ -1,7 +1,7 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10569.22145914031,
+ "balance": 10567.664433089723,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
@@ -34,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-26T04:14:59Z",
    "opened_ms": 1798258499999,
-   "checked_until_ms": 1798276500000
+   "checked_until_ms": 1798276800000
   },
   {
    "id": "bc631a",
@@ -54,27 +54,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-26T04:29:59Z",
    "opened_ms": 1798259399999,
-   "checked_until_ms": 1798276500000
-  },
-  {
-   "id": "d4dd7c",
-   "symbol": "PAXGUSDT",
-   "side": "BUY",
-   "entry": 3612.64,
-   "sl": 3611.625714285714,
-   "tp": 3614.2699999999995,
-   "qty": 8.790053070166426,
-   "notional": 31755.297323406037,
-   "risk": 8.915625256885258,
-   "fee_open": 15.87764866170302,
-   "rsi": 23.71,
-   "band": 3612.7457428038547,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-26T04:29:59Z",
-   "opened_ms": 1798259399999,
-   "checked_until_ms": 1798276500000
+   "checked_until_ms": 1798276800000
   }
  ],
  "closed": [
@@ -877,6 +857,31 @@
    "closed_at": "2026-12-26T04:22:59Z",
    "r_multiple": -5.9585882352925275,
    "balance_after": 10590.583239309763
+  },
+  {
+   "id": "d4dd7c",
+   "symbol": "PAXGUSDT",
+   "side": "BUY",
+   "entry": 3612.64,
+   "sl": 3611.625714285714,
+   "tp": 3614.2699999999995,
+   "qty": 8.790053070166426,
+   "notional": 31755.297323406037,
+   "risk": 8.915625256885258,
+   "fee_open": 15.87764866170302,
+   "rsi": 23.71,
+   "band": 3612.7457428038547,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-26T04:29:59Z",
+   "opened_ms": 1798259399999,
+   "exit": 3614.2699999999995,
+   "pnl": -17.43467471228999,
+   "reason": "TP",
+   "closed_at": "2026-12-26T09:16:59Z",
+   "r_multiple": -1.9555190140843723,
+   "balance_after": 10567.664433089723
   }
  ]
 }
