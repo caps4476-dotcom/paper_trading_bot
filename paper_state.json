@@ -1,5 +1,5 @@
 {
-  "balance": 5044.23892911444,
+  "balance": 5104.781712881996,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1183,30 +1183,7 @@
     "BTCUSDT_5m_RETEST_2026-12-26 08:14:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-26 09:39:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "f496db",
-      "symbol": "BTCUSDT",
-      "timeframe": "5m",
-      "category": "Momentum",
-      "category_key": "MOMENTUM",
-      "rsi": 42.75916018625761,
-      "side": "SELL",
-      "signal_entry": 49051.08,
-      "entry": 49051.08,
-      "sl": 49131.7125,
-      "tp": 48930.131250000006,
-      "qty": 0.6274924528405167,
-      "notional": 30779.182503676413,
-      "risk": 50.59628520366278,
-      "fee_open": 15.389591251838208,
-      "opened_at": "2026-12-26T09:39:59Z",
-      "opened_ms": 1798277999999,
-      "checked_until_ms": 1798278300000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -5959,6 +5936,33 @@
       "r_multiple": 1.0963042691581708,
       "closed_at": "2026-12-26T09:40:46Z",
       "balance_after": 5059.628520366278
+    },
+    {
+      "id": "f496db",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 42.75916018625761,
+      "side": "SELL",
+      "signal_entry": 49051.08,
+      "entry": 49051.08,
+      "sl": 49131.7125,
+      "tp": 48930.131250000006,
+      "qty": 0.6274924528405167,
+      "notional": 30779.182503676413,
+      "risk": 50.59628520366278,
+      "fee_open": 15.389591251838208,
+      "opened_at": "2026-12-26T09:39:59Z",
+      "opened_ms": 1798277999999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 48930.131250000006,
+      "reason": "TP",
+      "pnl": 45.15319251571822,
+      "r_multiple": 0.8924211003627095,
+      "closed_at": "2026-12-26T09:50:44Z",
+      "balance_after": 5104.781712881996
     }
   ],
   "created": "2026-12-08T11:45:35Z"
