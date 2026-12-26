@@ -1,41 +1,21 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10610.775087862148,
+ "balance": 10731.627918156852,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798287299999
+   "last_candle_ms": 1798288199999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798287299999
+   "last_candle_ms": 1798288199999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798287299999
+   "last_candle_ms": 1798288199999
   }
  },
  "open": [
-  {
-   "id": "bc631a",
-   "symbol": "ETHUSDT",
-   "side": "BUY",
-   "entry": 1555.86,
-   "sl": 1540.837142857143,
-   "tp": 1580.4949999999997,
-   "qty": 7.049646507718581,
-   "notional": 10968.263015499031,
-   "risk": 105.90583239309763,
-   "fee_open": 5.484131507749515,
-   "rsi": 29.93,
-   "band": 1558.2872891769543,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-26T04:29:59Z",
-   "opened_ms": 1798259399999,
-   "checked_until_ms": 1798287900000
-  },
   {
    "id": "3fbc6c",
    "symbol": "PAXGUSDT",
@@ -54,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-26T10:14:59Z",
    "opened_ms": 1798280099999,
-   "checked_until_ms": 1798287900000
+   "checked_until_ms": 1798288200000
   }
  ],
  "closed": [
@@ -907,6 +887,31 @@
    "closed_at": "2026-12-26T12:14:59Z",
    "r_multiple": 0.50354461677867,
    "balance_after": 10610.775087862148
+  },
+  {
+   "id": "bc631a",
+   "symbol": "ETHUSDT",
+   "side": "BUY",
+   "entry": 1555.86,
+   "sl": 1540.837142857143,
+   "tp": 1580.4949999999997,
+   "qty": 7.049646507718581,
+   "notional": 10968.263015499031,
+   "risk": 105.90583239309763,
+   "fee_open": 5.484131507749515,
+   "rsi": 29.93,
+   "band": 1558.2872891769543,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-26T04:29:59Z",
+   "opened_ms": 1798259399999,
+   "exit": 1573.79,
+   "pnl": 115.36869878695389,
+   "reason": "ZEIT",
+   "closed_at": "2026-12-26T12:29:59Z",
+   "r_multiple": 1.089351702168133,
+   "balance_after": 10731.627918156852
   }
  ]
 }
