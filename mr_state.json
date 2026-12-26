@@ -1,18 +1,18 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10307.456189268483,
+ "balance": 10509.112692354047,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798244099999
+   "last_candle_ms": 1798244999999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798244099999
+   "last_candle_ms": 1798244999999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798244099999
+   "last_candle_ms": 1798244999999
   }
  },
  "open": [
@@ -34,27 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-25T22:14:59Z",
    "opened_ms": 1798236899999,
-   "checked_until_ms": 1798244700000
-  },
-  {
-   "id": "bf7766",
-   "symbol": "ETHUSDT",
-   "side": "SELL",
-   "entry": 1601.63,
-   "sl": 1613.5400000000002,
-   "tp": 1577.5560000000003,
-   "qty": 8.660278312380495,
-   "notional": 13870.561553457972,
-   "risk": 103.14391470045213,
-   "fee_open": 6.935280776728987,
-   "rsi": 73.14,
-   "band": 1592.49813826733,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-25T22:14:59Z",
-   "opened_ms": 1798236899999,
-   "checked_until_ms": 1798244700000
+   "checked_until_ms": 1798245060000
   }
  ],
  "closed": [
@@ -757,6 +737,31 @@
    "closed_at": "2026-12-25T18:23:59Z",
    "r_multiple": -4.51707638888847,
    "balance_after": 10321.321325620833
+  },
+  {
+   "id": "bf7766",
+   "symbol": "ETHUSDT",
+   "side": "SELL",
+   "entry": 1601.63,
+   "sl": 1613.5400000000002,
+   "tp": 1577.5560000000003,
+   "qty": 8.660278312380495,
+   "notional": 13870.561553457972,
+   "risk": 103.14391470045213,
+   "fee_open": 6.935280776728987,
+   "rsi": 73.14,
+   "band": 1592.49813826733,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-25T22:14:59Z",
+   "opened_ms": 1798236899999,
+   "exit": 1577.5560000000003,
+   "pnl": 194.72122230883483,
+   "reason": "TP",
+   "closed_at": "2026-12-26T00:26:59Z",
+   "r_multiple": 1.887859529806864,
+   "balance_after": 10509.112692354047
   }
  ]
 }
