@@ -1212,7 +1212,7 @@
       "fee_open": 5.549619513035409,
       "opened_at": "2026-12-27T00:29:59Z",
       "opened_ms": 1798331399999,
-      "checked_until_ms": 1798331700000,
+      "checked_until_ms": 1798332000000,
       "source": "Signal-Bot",
       "capped": false
     }
