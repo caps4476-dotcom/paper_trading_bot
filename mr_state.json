@@ -1,18 +1,18 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10669.6551028517,
+ "balance": 10412.766165477384,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798359299999
+   "last_candle_ms": 1798360199999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798359299999
+   "last_candle_ms": 1798360199999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798359299999
+   "last_candle_ms": 1798360199999
   }
  },
  "open": [
@@ -34,47 +34,47 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-27T07:29:59Z",
    "opened_ms": 1798356599999,
-   "checked_until_ms": 1798359900000
+   "checked_until_ms": 1798360260000
   },
   {
-   "id": "09c5c6",
+   "id": "030b9d",
    "symbol": "BTCUSDT",
    "side": "SELL",
-   "entry": 49638.12,
-   "sl": 49844.79714285715,
-   "tp": 49315.208,
-   "qty": 0.5173786250100617,
-   "notional": 25681.702273684445,
-   "risk": 106.93033599243705,
-   "fee_open": 12.840851136842224,
-   "rsi": 72.79,
-   "band": 49550.634683925164,
+   "entry": 49772.58,
+   "sl": 50014.61428571429,
+   "tp": 49380.47,
+   "qty": 0.43103139070014246,
+   "notional": 21453.544376134098,
+   "risk": 104.32437476854452,
+   "fee_open": 10.72677218806705,
+   "rsi": 76.21,
+   "band": 49724.96692875264,
    "timeframe": "15m",
    "category": "Rückkehr zur Mitte",
    "category_key": "MEANREV",
-   "opened_at": "2026-12-27T07:44:59Z",
-   "opened_ms": 1798357499999,
-   "checked_until_ms": 1798359900000
+   "opened_at": "2026-12-27T08:29:59Z",
+   "opened_ms": 1798360199999,
+   "checked_until_ms": 1798360200000
   },
   {
-   "id": "8178d9",
+   "id": "825253",
    "symbol": "ETHUSDT",
    "side": "SELL",
-   "entry": 1592.74,
-   "sl": 1600.8114285714287,
-   "tp": 1580.417,
-   "qty": 13.232097210043902,
-   "notional": 21075.290510325325,
-   "risk": 106.80192748106863,
-   "fee_open": 10.537645255162664,
-   "rsi": 74.25,
-   "band": 1588.3807129531392,
+   "entry": 1597.59,
+   "sl": 1606.8971428571429,
+   "tp": 1582.913,
+   "qty": 11.197540281299247,
+   "notional": 17889.078378000864,
+   "risk": 104.21710704666384,
+   "fee_open": 8.944539189000432,
+   "rsi": 76.21,
+   "band": 1595.103068252475,
    "timeframe": "15m",
    "category": "Rückkehr zur Mitte",
    "category_key": "MEANREV",
-   "opened_at": "2026-12-27T07:44:59Z",
-   "opened_ms": 1798357499999,
-   "checked_until_ms": 1798359900000
+   "opened_at": "2026-12-27T08:29:59Z",
+   "opened_ms": 1798360199999,
+   "checked_until_ms": 1798360200000
   }
  ],
  "closed": [
@@ -977,6 +977,56 @@
    "closed_at": "2026-12-26T15:50:59Z",
    "r_multiple": -5.749415572232135,
    "balance_after": 10709.097245111372
+  },
+  {
+   "id": "09c5c6",
+   "symbol": "BTCUSDT",
+   "side": "SELL",
+   "entry": 49638.12,
+   "sl": 49844.79714285715,
+   "tp": 49315.208,
+   "qty": 0.5173786250100617,
+   "notional": 25681.702273684445,
+   "risk": 106.93033599243705,
+   "fee_open": 12.840851136842224,
+   "rsi": 72.79,
+   "band": 49550.634683925164,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-27T07:44:59Z",
+   "opened_ms": 1798357499999,
+   "exit": 49844.79714285715,
+   "pnl": -132.66550343411825,
+   "reason": "SL",
+   "closed_at": "2026-12-27T08:25:59Z",
+   "r_multiple": -1.2406722769813554,
+   "balance_after": 10549.830450554424
+  },
+  {
+   "id": "8178d9",
+   "symbol": "ETHUSDT",
+   "side": "SELL",
+   "entry": 1592.74,
+   "sl": 1600.8114285714287,
+   "tp": 1580.417,
+   "qty": 13.232097210043902,
+   "notional": 21075.290510325325,
+   "risk": 106.80192748106863,
+   "fee_open": 10.537645255162664,
+   "rsi": 74.25,
+   "band": 1588.3807129531392,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-27T07:44:59Z",
+   "opened_ms": 1798357499999,
+   "exit": 1600.8114285714287,
+   "pnl": -127.93061895513578,
+   "reason": "SL",
+   "closed_at": "2026-12-27T08:25:59Z",
+   "r_multiple": -1.1978306194690387,
+   "balance_after": 10432.437476854451
   }
  ]
 }
