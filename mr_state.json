@@ -1,7 +1,7 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10412.766165477384,
+ "balance": 10409.910474545071,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
@@ -16,26 +16,6 @@
   }
  },
  "open": [
-  {
-   "id": "2f177d",
-   "symbol": "PAXGUSDT",
-   "side": "SELL",
-   "entry": 3617.6,
-   "sl": 3618.0671428571427,
-   "tp": 3616.1135000000004,
-   "qty": 8.880830311624868,
-   "notional": 32127.29173533412,
-   "risk": 4.148616445571,
-   "fee_open": 16.063645867667063,
-   "rsi": 71.82,
-   "band": 3617.1013922005973,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-27T07:29:59Z",
-   "opened_ms": 1798356599999,
-   "checked_until_ms": 1798361400000
-  },
   {
    "id": "030b9d",
    "symbol": "BTCUSDT",
@@ -54,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-27T08:29:59Z",
    "opened_ms": 1798360199999,
-   "checked_until_ms": 1798361400000
+   "checked_until_ms": 1798361700000
   },
   {
    "id": "825253",
@@ -74,7 +54,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-27T08:29:59Z",
    "opened_ms": 1798360199999,
-   "checked_until_ms": 1798361400000
+   "checked_until_ms": 1798361700000
   }
  ],
  "closed": [
@@ -1027,6 +1007,31 @@
    "closed_at": "2026-12-27T08:25:59Z",
    "r_multiple": -1.1978306194690387,
    "balance_after": 10432.437476854451
+  },
+  {
+   "id": "2f177d",
+   "symbol": "PAXGUSDT",
+   "side": "SELL",
+   "entry": 3617.6,
+   "sl": 3618.0671428571427,
+   "tp": 3616.1135000000004,
+   "qty": 8.880830311624868,
+   "notional": 32127.29173533412,
+   "risk": 4.148616445571,
+   "fee_open": 16.063645867667063,
+   "rsi": 71.82,
+   "band": 3617.1013922005973,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-27T07:29:59Z",
+   "opened_ms": 1798356599999,
+   "exit": 3616.1135000000004,
+   "pnl": -18.91933679997888,
+   "reason": "TP",
+   "closed_at": "2026-12-27T08:53:59Z",
+   "r_multiple": -4.56039671254181,
+   "balance_after": 10409.910474545071
   }
  ]
 }
