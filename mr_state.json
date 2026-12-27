@@ -1,18 +1,18 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10286.66184613384,
+ "balance": 10365.829939087296,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798373699999
+   "last_candle_ms": 1798374599999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798373699999
+   "last_candle_ms": 1798374599999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798373699999
+   "last_candle_ms": 1798374599999
   }
  },
  "open": [
@@ -34,27 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-27T08:29:59Z",
    "opened_ms": 1798360199999,
-   "checked_until_ms": 1798374300000
-  },
-  {
-   "id": "7f0d2b",
-   "symbol": "BTCUSDT",
-   "side": "SELL",
-   "entry": 50017.82,
-   "sl": 50333.90571428571,
-   "tp": 49749.87200000001,
-   "qty": 0.32569669238817595,
-   "notional": 16290.638534467154,
-   "risk": 102.94807165401075,
-   "fee_open": 8.145319267233578,
-   "rsi": 71.66,
-   "band": 49973.24205525362,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-27T11:59:59Z",
-   "opened_ms": 1798372799999,
-   "checked_until_ms": 1798374300000
+   "checked_until_ms": 1798374600000
   }
  ],
  "closed": [
@@ -1057,6 +1037,31 @@
    "closed_at": "2026-12-27T11:54:59Z",
    "r_multiple": -1.2061426834450968,
    "balance_after": 10294.807165401075
+  },
+  {
+   "id": "7f0d2b",
+   "symbol": "BTCUSDT",
+   "side": "SELL",
+   "entry": 50017.82,
+   "sl": 50333.90571428571,
+   "tp": 49749.87200000001,
+   "qty": 0.32569669238817595,
+   "notional": 16290.638534467154,
+   "risk": 102.94807165401075,
+   "fee_open": 8.145319267233578,
+   "rsi": 71.66,
+   "band": 49973.24205525362,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-27T11:59:59Z",
+   "opened_ms": 1798372799999,
+   "exit": 49749.87200000001,
+   "pnl": 71.02277368622238,
+   "reason": "TP",
+   "closed_at": "2026-12-27T12:25:59Z",
+   "r_multiple": 0.6898893057940576,
+   "balance_after": 10365.829939087296
   }
  ]
 }
