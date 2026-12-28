@@ -1,9 +1,9 @@
 {
-  "balance": 4309.275613322942,
+  "balance": 4359.7558200428775,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349655,
+  "telegram_offset": 644349656,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1205,30 +1205,7 @@
     "PAXGUSDT_5m_RETEST_2026-12-28 04:54:59.999000+00:00",
     "PAXGUSDT_5m_RETEST_2026-12-28 05:04:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "4db1a3",
-      "symbol": "PAXGUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 61.82608165938319,
-      "side": "SELL",
-      "signal_entry": 3590.23,
-      "entry": 3590.23,
-      "sl": 3595.617142857143,
-      "tp": 3582.1492857142857,
-      "qty": 8.025929876167638,
-      "notional": 28814.934219313338,
-      "risk": 43.23683080432599,
-      "fee_open": 14.40746710965667,
-      "opened_at": "2026-12-28T05:04:59Z",
-      "opened_ms": 1798434299999,
-      "checked_until_ms": 1798435500000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -6575,6 +6552,33 @@
       "r_multiple": -1.6966293718401317,
       "closed_at": "2026-12-28T05:01:18Z",
       "balance_after": 4323.683080432599
+    },
+    {
+      "id": "4db1a3",
+      "symbol": "PAXGUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 61.82608165938319,
+      "side": "SELL",
+      "signal_entry": 3590.23,
+      "entry": 3590.23,
+      "sl": 3595.617142857143,
+      "tp": 3582.1492857142857,
+      "qty": 8.025929876167638,
+      "notional": 28814.934219313338,
+      "risk": 43.23683080432599,
+      "fee_open": 14.40746710965667,
+      "opened_at": "2026-12-28T05:04:59Z",
+      "opened_ms": 1798434299999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 3582.1492857142857,
+      "reason": "TP",
+      "pnl": 36.07273961027889,
+      "r_multiple": 0.8343058207372056,
+      "closed_at": "2026-12-28T05:31:13Z",
+      "balance_after": 4359.7558200428775
     }
   ],
   "created": "2026-12-08T11:45:35Z"
