@@ -1,21 +1,42 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10537.314308816138,
+ "balance": 10527.379063780863,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798425899999
+   "last_candle_ms": 1798426799999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798425899999
+   "last_candle_ms": 1798426799999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798425899999
+   "last_candle_ms": 1798426799999
   }
  },
- "open": [],
+ "open": [
+  {
+   "id": "c50c35",
+   "symbol": "PAXGUSDT",
+   "side": "BUY",
+   "entry": 3573.99,
+   "sl": 3555.0371428571425,
+   "tp": 3602.1330000000003,
+   "qty": 5.559749767220391,
+   "notional": 19870.490070548007,
+   "risk": 105.37314308816138,
+   "fee_open": 9.935245035274004,
+   "rsi": 25.04,
+   "band": 3576.8628024542745,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-28T02:59:59Z",
+   "opened_ms": 1798426799999,
+   "checked_until_ms": 1798426800000
+  }
+ ],
  "closed": [
   {
    "id": "bdbf44",
