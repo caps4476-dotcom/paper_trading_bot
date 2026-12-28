@@ -34,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-28T02:59:59Z",
    "opened_ms": 1798426799999,
-   "checked_until_ms": 1798444860000
+   "checked_until_ms": 1798445100000
   },
   {
    "id": "35367b",
@@ -54,7 +54,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-28T07:14:59Z",
    "opened_ms": 1798442099999,
-   "checked_until_ms": 1798444860000
+   "checked_until_ms": 1798445100000
   },
   {
    "id": "005058",
@@ -74,7 +74,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-28T07:44:59Z",
    "opened_ms": 1798443899999,
-   "checked_until_ms": 1798444860000
+   "checked_until_ms": 1798445100000
   }
  ],
  "closed": [
