@@ -1,18 +1,18 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10021.03823103915,
+ "balance": 9906.62959960853,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798562699999
+   "last_candle_ms": 1798563599999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798562699999
+   "last_candle_ms": 1798563599999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798562699999
+   "last_candle_ms": 1798563599999
   }
  },
  "open": [
@@ -34,27 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-29T11:14:59Z",
    "opened_ms": 1798542899999,
-   "checked_until_ms": 1798563300000
-  },
-  {
-   "id": "3da096",
-   "symbol": "PAXGUSDT",
-   "side": "BUY",
-   "entry": 3549.43,
-   "sl": 3536.805714285714,
-   "tp": 3569.1835,
-   "qty": 7.949079900035991,
-   "notional": 28214.702669584745,
-   "risk": 100.35145582373943,
-   "fee_open": 14.107351334792375,
-   "rsi": 22.49,
-   "band": 3555.6780325515924,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-29T15:29:59Z",
-   "opened_ms": 1798558199999,
-   "checked_until_ms": 1798563300000
+   "checked_until_ms": 1798563660000
   }
  ],
  "closed": [
@@ -1532,6 +1512,31 @@
    "closed_at": "2026-12-29T15:22:59Z",
    "r_multiple": -1.2989914010823826,
    "balance_after": 10035.145582373943
+  },
+  {
+   "id": "3da096",
+   "symbol": "PAXGUSDT",
+   "side": "BUY",
+   "entry": 3549.43,
+   "sl": 3536.805714285714,
+   "tp": 3569.1835,
+   "qty": 7.949079900035991,
+   "notional": 28214.702669584745,
+   "risk": 100.35145582373943,
+   "fee_open": 14.107351334792375,
+   "rsi": 22.49,
+   "band": 3555.6780325515924,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-29T15:29:59Z",
+   "opened_ms": 1798558199999,
+   "exit": 3536.805714285714,
+   "pnl": -128.5159827654123,
+   "reason": "SL",
+   "closed_at": "2026-12-29T16:58:59Z",
+   "r_multiple": -1.2806588774470993,
+   "balance_after": 9906.62959960853
   }
  ]
 }
