@@ -1,7 +1,7 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 10278.299872768164,
+ "balance": 10167.216855050447,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
@@ -16,26 +16,6 @@
   }
  },
  "open": [
-  {
-   "id": "c42672",
-   "symbol": "ETHUSDT",
-   "side": "BUY",
-   "entry": 1554.62,
-   "sl": 1543.172857142857,
-   "tp": 1575.3134999999997,
-   "qty": 9.091208678106383,
-   "notional": 14133.374835157745,
-   "risk": 104.06836448238049,
-   "fee_open": 7.066687417578874,
-   "rsi": 26.23,
-   "band": 1557.0148134077876,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-29T08:14:59Z",
-   "opened_ms": 1798532099999,
-   "checked_until_ms": 1798551900000
-  },
   {
    "id": "ca69e2",
    "symbol": "BTCUSDT",
@@ -54,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-29T11:14:59Z",
    "opened_ms": 1798542899999,
-   "checked_until_ms": 1798551900000
+   "checked_until_ms": 1798552200000
   }
  ],
  "closed": [
@@ -1482,6 +1462,31 @@
    "closed_at": "2026-12-29T11:13:59Z",
    "r_multiple": -1.1763655778174769,
    "balance_after": 10285.211397834928
+  },
+  {
+   "id": "c42672",
+   "symbol": "ETHUSDT",
+   "side": "BUY",
+   "entry": 1554.62,
+   "sl": 1543.172857142857,
+   "tp": 1575.3134999999997,
+   "qty": 9.091208678106383,
+   "notional": 14133.374835157745,
+   "risk": 104.06836448238049,
+   "fee_open": 7.066687417578874,
+   "rsi": 26.23,
+   "band": 1557.0148134077876,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-29T08:14:59Z",
+   "opened_ms": 1798532099999,
+   "exit": 1543.172857142857,
+   "pnl": -118.14970513529674,
+   "reason": "SL",
+   "closed_at": "2026-12-29T13:45:59Z",
+   "r_multiple": -1.135308561088229,
+   "balance_after": 10167.216855050447
   }
  ]
 }
