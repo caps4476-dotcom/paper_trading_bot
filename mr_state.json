@@ -1,7 +1,7 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 9874.629212457796,
+ "balance": 9794.593114100648,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
@@ -34,27 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-30T05:29:59Z",
    "opened_ms": 1798608599999,
-   "checked_until_ms": 1798635660000
-  },
-  {
-   "id": "3ddac5",
-   "symbol": "PAXGUSDT",
-   "side": "BUY",
-   "entry": 3520.12,
-   "sl": 3512.38,
-   "tp": 3536.707,
-   "qty": 8.428232623520634,
-   "notional": 29668.390222707454,
-   "risk": 65.2345205060495,
-   "fee_open": 14.83419511135373,
-   "rsi": 26.8,
-   "band": 3521.219102660464,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-30T11:59:59Z",
-   "opened_ms": 1798631999999,
-   "checked_until_ms": 1798635660000
+   "checked_until_ms": 1798635900000
   }
  ],
  "closed": [
@@ -1607,6 +1587,31 @@
    "closed_at": "2026-12-30T08:57:59Z",
    "r_multiple": 1.2888437607372851,
    "balance_after": 9889.46340756915
+  },
+  {
+   "id": "3ddac5",
+   "symbol": "PAXGUSDT",
+   "side": "BUY",
+   "entry": 3520.12,
+   "sl": 3512.38,
+   "tp": 3536.707,
+   "qty": 8.428232623520634,
+   "notional": 29668.390222707454,
+   "risk": 65.2345205060495,
+   "fee_open": 14.83419511135373,
+   "rsi": 26.8,
+   "band": 3521.219102660464,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-30T11:59:59Z",
+   "opened_ms": 1798631999999,
+   "exit": 3512.38,
+   "pnl": -94.8702934685023,
+   "reason": "SL",
+   "closed_at": "2026-12-30T13:01:59Z",
+   "r_multiple": -1.4542958656330511,
+   "balance_after": 9794.593114100648
   }
  ]
 }
