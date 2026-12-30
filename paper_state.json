@@ -1,9 +1,9 @@
 {
-  "balance": 4145.484910822311,
+  "balance": 4124.7574862681995,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349702,
+  "telegram_offset": 644349703,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1227,7 +1227,8 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-30 10:54:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-30 13:59:59.999000+00:00",
     "PAXGUSDT_5m_RETEST_2026-12-30 14:14:59.999000+00:00",
-    "PAXGUSDT_5m_RETEST_2026-12-30 14:19:59.999000+00:00"
+    "PAXGUSDT_5m_RETEST_2026-12-30 14:19:59.999000+00:00",
+    "EURUSDT_5m_RETEST_2026-12-30 14:44:59.999000+00:00"
   ],
   "open": [
     {
@@ -1248,7 +1249,7 @@
       "fee_open": 2.7507233505387365,
       "opened_at": "2026-12-30T05:29:59Z",
       "opened_ms": 1798608599999,
-      "checked_until_ms": 1798641900000,
+      "checked_until_ms": 1798642200000,
       "source": "Signal-Bot",
       "capped": false
     },
@@ -1270,7 +1271,7 @@
       "fee_open": 10.726222793116133,
       "opened_at": "2026-12-30T14:14:59Z",
       "opened_ms": 1798640099999,
-      "checked_until_ms": 1798641900000,
+      "checked_until_ms": 1798642200000,
       "source": "Signal-Bot",
       "capped": false
     },
@@ -1292,9 +1293,31 @@
       "fee_open": 10.535463702716177,
       "opened_at": "2026-12-30T14:19:59Z",
       "opened_ms": 1798640399999,
-      "checked_until_ms": 1798641900000,
+      "checked_until_ms": 1798642200000,
       "source": "Signal-Bot",
       "capped": false
+    },
+    {
+      "id": "a50d51",
+      "symbol": "EURUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 63.88604702892433,
+      "side": "SELL",
+      "signal_entry": 1.0626,
+      "entry": 1.0626,
+      "sl": 1.063157142857143,
+      "tp": 1.0617642857142857,
+      "qty": 39012.65679298241,
+      "notional": 41454.849108223105,
+      "risk": 21.73562307037847,
+      "fee_open": 20.727424554111554,
+      "opened_at": "2026-12-30T14:44:59Z",
+      "opened_ms": 1798641899999,
+      "checked_until_ms": 1798642200000,
+      "source": "Signal-Bot",
+      "capped": true
     }
   ],
   "closed": [
