@@ -1,5 +1,5 @@
 {
-  "balance": 4245.878805639215,
+  "balance": 4200.092788178882,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1222,30 +1222,7 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-30 03:09:59.999000+00:00",
     "BTCUSDT_15m_MOMENTUM_2026-12-30 03:59:59.999000+00:00"
   ],
-  "open": [
-    {
-      "id": "fa70ac",
-      "symbol": "BTCUSDT",
-      "timeframe": "15m",
-      "category": "Momentum",
-      "category_key": "MOMENTUM",
-      "rsi": 40.494961476522015,
-      "side": "SELL",
-      "signal_entry": 47896.45,
-      "entry": 47896.45,
-      "sl": 48207.3325,
-      "tp": 47430.12625,
-      "qty": 0.13668032316941459,
-      "notional": 6546.502264667707,
-      "risk": 42.49152056771549,
-      "fee_open": 3.273251132333854,
-      "opened_at": "2026-12-30T03:59:59Z",
-      "opened_ms": 1798603199999,
-      "checked_until_ms": 1798607100000,
-      "source": "Signal-Bot",
-      "capped": false
-    }
-  ],
+  "open": [],
   "closed": [
     {
       "id": "a63dc7",
@@ -7051,6 +7028,33 @@
       "r_multiple": -1.2381714059194742,
       "closed_at": "2026-12-30T03:40:44Z",
       "balance_after": 4249.152056771549
+    },
+    {
+      "id": "fa70ac",
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 40.494961476522015,
+      "side": "SELL",
+      "signal_entry": 47896.45,
+      "entry": 47896.45,
+      "sl": 48207.3325,
+      "tp": 47430.12625,
+      "qty": 0.13668032316941459,
+      "notional": 6546.502264667707,
+      "risk": 42.49152056771549,
+      "fee_open": 3.273251132333854,
+      "opened_at": "2026-12-30T03:59:59Z",
+      "opened_ms": 1798603199999,
+      "source": "Signal-Bot",
+      "capped": false,
+      "exit": 48207.3325,
+      "reason": "SL",
+      "pnl": -49.05926859266705,
+      "r_multiple": -1.1545660860614542,
+      "closed_at": "2026-12-30T05:10:44Z",
+      "balance_after": 4200.092788178882
     }
   ],
   "created": "2026-12-08T11:45:35Z"
