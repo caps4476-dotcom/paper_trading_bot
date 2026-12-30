@@ -1,7 +1,7 @@
 {
  "strategy": "grid",
  "start_balance": 10000.0,
- "balance": 6833.457718931244,
+ "balance": 6500.124385597911,
  "created": "2026-12-21T18:01:23Z",
  "markets": {
   "BTCUSDT": {
@@ -9,24 +9,24 @@
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 50589.95908930552,
-   "checked_until_ms": 1798647000000,
-   "last_price": 48847.83
+   "checked_until_ms": 1798647300000,
+   "last_price": 48748.53
   },
   "ETHUSDT": {
    "spacing": 1.2,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 1609.6905553456313,
-   "checked_until_ms": 1798647000000,
-   "last_price": 1575.65
+   "checked_until_ms": 1798647300000,
+   "last_price": 1571.19
   },
   "PAXGUSDT": {
    "spacing": 0.5,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 3621.2159999999994,
-   "checked_until_ms": 1798647000000,
-   "last_price": 3519.68
+   "checked_until_ms": 1798647300000,
+   "last_price": 3514.11
   }
  },
  "open": [
@@ -199,6 +199,23 @@
    "category_key": "GRID",
    "opened_at": "2026-12-30T15:37:59Z",
    "opened_ms": 1798645079999
+  },
+  {
+   "id": "244b3c",
+   "symbol": "PAXGUSDT",
+   "side": "BUY",
+   "level": 6,
+   "entry": 3513.928456841058,
+   "qty": 0.09481316161063107,
+   "notional": 333.33333333333337,
+   "fee_open": 0.16666666666666669,
+   "tp": 3531.5863887849832,
+   "sl": null,
+   "timeframe": "grid",
+   "category": "Grid",
+   "category_key": "GRID",
+   "opened_at": "2026-12-30T16:11:59Z",
+   "opened_ms": 1798647119999
   }
  ],
  "closed": [
