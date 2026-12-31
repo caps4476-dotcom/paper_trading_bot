@@ -1,41 +1,21 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 9589.467069206103,
+ "balance": 9586.534784880945,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798706699999
+   "last_candle_ms": 1798707599999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798706699999
+   "last_candle_ms": 1798707599999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798706699999
+   "last_candle_ms": 1798707599999
   }
  },
  "open": [
-  {
-   "id": "5cd8a7",
-   "symbol": "ETHUSDT",
-   "side": "SELL",
-   "entry": 1636.48,
-   "sl": 1663.2857142857144,
-   "tp": 1584.317,
-   "qty": 3.5836482268735,
-   "notional": 5864.568650313946,
-   "risk": 96.06225047007783,
-   "fee_open": 2.932284325156973,
-   "rsi": 80.08,
-   "band": 1626.706385982814,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-31T00:59:59Z",
-   "opened_ms": 1798678799999,
-   "checked_until_ms": 1798707300000
-  },
   {
    "id": "be500f",
    "symbol": "BTCUSDT",
@@ -54,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-31T01:14:59Z",
    "opened_ms": 1798679699999,
-   "checked_until_ms": 1798707300000
+   "checked_until_ms": 1798707660000
   },
   {
    "id": "7045f2",
@@ -74,7 +54,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-31T02:59:59Z",
    "opened_ms": 1798685999999,
-   "checked_until_ms": 1798707300000
+   "checked_until_ms": 1798707660000
   }
  ],
  "closed": [
@@ -1777,6 +1757,31 @@
    "closed_at": "2026-12-31T00:57:59Z",
    "r_multiple": -1.0710005298921499,
    "balance_after": 9606.225047007783
+  },
+  {
+   "id": "5cd8a7",
+   "symbol": "ETHUSDT",
+   "side": "SELL",
+   "entry": 1636.48,
+   "sl": 1663.2857142857144,
+   "tp": 1584.317,
+   "qty": 3.5836482268735,
+   "notional": 5864.568650313946,
+   "risk": 96.06225047007783,
+   "fee_open": 2.932284325156973,
+   "rsi": 80.08,
+   "band": 1626.706385982814,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-31T00:59:59Z",
+   "opened_ms": 1798678799999,
+   "exit": 1636.48,
+   "pnl": -5.864568650313946,
+   "reason": "ZEIT",
+   "closed_at": "2026-12-31T08:59:59Z",
+   "r_multiple": -0.06104966958004679,
+   "balance_after": 9586.534784880945
   }
  ]
 }
