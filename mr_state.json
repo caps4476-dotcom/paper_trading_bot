@@ -1,41 +1,21 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 9586.534784880945,
+ "balance": 9620.791825602662,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798707599999
+   "last_candle_ms": 1798708499999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798707599999
+   "last_candle_ms": 1798708499999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798707599999
+   "last_candle_ms": 1798708499999
   }
  },
  "open": [
-  {
-   "id": "be500f",
-   "symbol": "BTCUSDT",
-   "side": "SELL",
-   "entry": 51458.09,
-   "sl": 52363.15142857143,
-   "tp": 49619.674999999996,
-   "qty": 0.10610653000471681,
-   "notional": 5460.039370570418,
-   "risk": 96.03292762682626,
-   "fee_open": 2.7300196852852094,
-   "rsi": 84.55,
-   "band": 51453.52458566944,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2026-12-31T01:14:59Z",
-   "opened_ms": 1798679699999,
-   "checked_until_ms": 1798708200000
-  },
   {
    "id": "7045f2",
    "symbol": "PAXGUSDT",
@@ -54,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-31T02:59:59Z",
    "opened_ms": 1798685999999,
-   "checked_until_ms": 1798708200000
+   "checked_until_ms": 1798708500000
   }
  ],
  "closed": [
@@ -1782,6 +1762,31 @@
    "closed_at": "2026-12-31T08:59:59Z",
    "r_multiple": -0.06104966958004679,
    "balance_after": 9586.534784880945
+  },
+  {
+   "id": "be500f",
+   "symbol": "BTCUSDT",
+   "side": "SELL",
+   "entry": 51458.09,
+   "sl": 52363.15142857143,
+   "tp": 49619.674999999996,
+   "qty": 0.10610653000471681,
+   "notional": 5460.039370570418,
+   "risk": 96.03292762682626,
+   "fee_open": 2.7300196852852094,
+   "rsi": 84.55,
+   "band": 51453.52458566944,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-31T01:14:59Z",
+   "opened_ms": 1798679699999,
+   "exit": 51109.68,
+   "pnl": 31.527021036432036,
+   "reason": "ZEIT",
+   "closed_at": "2026-12-31T09:14:59Z",
+   "r_multiple": 0.3282938656097488,
+   "balance_after": 9620.791825602662
   }
  ]
 }
