@@ -34,7 +34,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-31T01:14:59Z",
    "opened_ms": 1798679699999,
-   "checked_until_ms": 1798707900000
+   "checked_until_ms": 1798708200000
   },
   {
    "id": "7045f2",
@@ -54,7 +54,7 @@
    "category_key": "MEANREV",
    "opened_at": "2026-12-31T02:59:59Z",
    "opened_ms": 1798685999999,
-   "checked_until_ms": 1798707900000
+   "checked_until_ms": 1798708200000
   }
  ],
  "closed": [
