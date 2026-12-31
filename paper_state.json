@@ -1,9 +1,9 @@
 {
-  "balance": 3679.423225138625,
+  "balance": 3669.5461751482812,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349729,
+  "telegram_offset": 644349731,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1239,9 +1239,56 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-31 14:39:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-31 20:54:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2026-12-31 21:09:59.999000+00:00",
-    "BTCUSDT_5m_RETEST_2026-12-31 21:34:59.999000+00:00"
+    "BTCUSDT_5m_RETEST_2026-12-31 21:34:59.999000+00:00",
+    "BTCUSDT_15m_MOMENTUM_2026-12-31 23:14:59.999000+00:00",
+    "BTCUSDT_5m_MOMENTUM_2026-12-31 23:14:59.999000+00:00"
   ],
-  "open": [],
+  "open": [
+    {
+      "id": "c4c780",
+      "symbol": "BTCUSDT",
+      "timeframe": "15m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 41.29592678722697,
+      "side": "SELL",
+      "signal_entry": 49328.06,
+      "entry": 49328.06,
+      "sl": 49553.81642857143,
+      "tp": 48989.42535714285,
+      "qty": 0.16298199118499984,
+      "notional": 8039.585440093143,
+      "risk": 36.794232251386255,
+      "fee_open": 4.0197927200465715,
+      "opened_at": "2026-12-31T23:14:59Z",
+      "opened_ms": 1798758899999,
+      "checked_until_ms": 1798759200000,
+      "source": "Signal-Bot",
+      "capped": false
+    },
+    {
+      "id": "fc6c81",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 38.50493123470527,
+      "side": "SELL",
+      "signal_entry": 49328.06,
+      "entry": 49328.06,
+      "sl": 49482.82571428571,
+      "tp": 49095.91142857143,
+      "qty": 0.237481760697554,
+      "notional": 11714.514540594586,
+      "risk": 36.75403432418579,
+      "fee_open": 5.857257270297294,
+      "opened_at": "2026-12-31T23:14:59Z",
+      "opened_ms": 1798758899999,
+      "checked_until_ms": 1798759200000,
+      "source": "Signal-Bot",
+      "capped": false
+    }
+  ],
   "closed": [
     {
       "id": "a63dc7",
