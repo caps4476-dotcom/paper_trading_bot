@@ -1,21 +1,62 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 9737.562416003339,
+ "balance": 9729.20266008768,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798731899999
+   "last_candle_ms": 1798732799999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798731899999
+   "last_candle_ms": 1798732799999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798731899999
+   "last_candle_ms": 1798732799999
   }
  },
- "open": [],
+ "open": [
+  {
+   "id": "65e4eb",
+   "symbol": "BTCUSDT",
+   "side": "BUY",
+   "entry": 49647.44,
+   "sl": 49046.317142857144,
+   "tp": 50819.839,
+   "qty": 0.16198955505179258,
+   "notional": 8042.366715060569,
+   "risk": 97.37562416003338,
+   "fee_open": 4.021183357530285,
+   "rsi": 24.45,
+   "band": 50120.59049859581,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-31T15:59:59Z",
+   "opened_ms": 1798732799999,
+   "checked_until_ms": 1798732800000
+  },
+  {
+   "id": "42f900",
+   "symbol": "ETHUSDT",
+   "side": "BUY",
+   "entry": 1609.61,
+   "sl": 1591.5542857142857,
+   "tp": 1636.3565,
+   "qty": 5.3908369830303515,
+   "notional": 8677.145116255484,
+   "risk": 97.33541232645808,
+   "fee_open": 4.338572558127742,
+   "rsi": 29.16,
+   "band": 1620.3517878501361,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2026-12-31T15:59:59Z",
+   "opened_ms": 1798732799999,
+   "checked_until_ms": 1798732800000
+  }
+ ],
  "closed": [
   {
    "id": "bdbf44",
