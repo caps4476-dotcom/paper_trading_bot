@@ -1,9 +1,9 @@
 {
-  "balance": 3489.3042368260517,
+  "balance": 3471.8577156419215,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349741,
+  "telegram_offset": 644349742,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1246,7 +1246,8 @@
     "PAXGUSDT_5m_RETEST_2027-01-01 01:49:59.999000+00:00",
     "BTCUSDT_5m_MOMENTUM_2027-01-01 03:54:59.999000+00:00",
     "BTCUSDT_5m_RETEST_2027-01-01 06:44:59.999000+00:00",
-    "BTCUSDT_5m_RETEST_2027-01-01 07:59:59.999000+00:00"
+    "BTCUSDT_5m_RETEST_2027-01-01 07:59:59.999000+00:00",
+    "EURUSDT_5m_RETEST_2027-01-01 08:59:59.999000+00:00"
   ],
   "open": [
     {
@@ -1267,7 +1268,7 @@
       "fee_open": 4.0197927200465715,
       "opened_at": "2026-12-31T23:14:59Z",
       "opened_ms": 1798758899999,
-      "checked_until_ms": 1798794060000,
+      "checked_until_ms": 1798794300000,
       "source": "Signal-Bot",
       "capped": false
     },
@@ -1289,9 +1290,31 @@
       "fee_open": 12.9717946555112,
       "opened_at": "2027-01-01T07:59:59Z",
       "opened_ms": 1798790399999,
-      "checked_until_ms": 1798794060000,
+      "checked_until_ms": 1798794300000,
       "source": "Signal-Bot",
       "capped": false
+    },
+    {
+      "id": "a7bb5c",
+      "symbol": "EURUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 63.07459122107087,
+      "side": "SELL",
+      "signal_entry": 1.0542,
+      "entry": 1.0542,
+      "sl": 1.0544464285714286,
+      "tp": 1.053830357142857,
+      "qty": 33099.07263162637,
+      "notional": 34893.04236826052,
+      "risk": 8.156557184221052,
+      "fee_open": 17.446521184130262,
+      "opened_at": "2027-01-01T08:59:59Z",
+      "opened_ms": 1798793999999,
+      "checked_until_ms": 1798794300000,
+      "source": "Signal-Bot",
+      "capped": true
     }
   ],
   "closed": [
