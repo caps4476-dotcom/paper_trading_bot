@@ -1,40 +1,40 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 9572.708245230371,
+ "balance": 9457.969257008293,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798800299999
+   "last_candle_ms": 1798801199999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798800299999
+   "last_candle_ms": 1798801199999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798800299999
+   "last_candle_ms": 1798801199999
   }
  },
  "open": [
   {
-   "id": "7123e3",
+   "id": "9d190f",
    "symbol": "ETHUSDT",
    "side": "SELL",
-   "entry": 1612.05,
-   "sl": 1619.8557142857142,
-   "tp": 1600.8635000000002,
-   "qty": 12.27639518422608,
-   "notional": 19790.16285673165,
-   "risk": 95.82603326658736,
-   "fee_open": 9.895081428365826,
-   "rsi": 72.53,
-   "band": 1611.6919519207504,
+   "entry": 1619.69,
+   "sl": 1628.237142857143,
+   "tp": 1605.4575,
+   "qty": 11.076144830792508,
+   "notional": 17939.92102098632,
+   "risk": 94.66939217518785,
+   "fee_open": 8.969960510493161,
+   "rsi": 75.27,
+   "band": 1618.7728278217248,
    "timeframe": "15m",
    "category": "Rückkehr zur Mitte",
    "category_key": "MEANREV",
-   "opened_at": "2027-01-01T09:59:59Z",
-   "opened_ms": 1798797599999,
-   "checked_until_ms": 1798800900000
+   "opened_at": "2027-01-01T10:59:59Z",
+   "opened_ms": 1798801199999,
+   "checked_until_ms": 1798801200000
   }
  ],
  "closed": [
@@ -1887,6 +1887,31 @@
    "closed_at": "2027-01-01T00:29:59Z",
    "r_multiple": 0.5855481752788219,
    "balance_after": 9582.603326658736
+  },
+  {
+   "id": "7123e3",
+   "symbol": "ETHUSDT",
+   "side": "SELL",
+   "entry": 1612.05,
+   "sl": 1619.8557142857142,
+   "tp": 1600.8635000000002,
+   "qty": 12.27639518422608,
+   "notional": 19790.16285673165,
+   "risk": 95.82603326658736,
+   "fee_open": 9.895081428365826,
+   "rsi": 72.53,
+   "band": 1611.6919519207504,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2027-01-01T09:59:59Z",
+   "opened_ms": 1798797599999,
+   "exit": 1619.8557142857142,
+   "pnl": -115.6641091399515,
+   "reason": "SL",
+   "closed_at": "2027-01-01T10:59:59Z",
+   "r_multiple": -1.2070217789165367,
+   "balance_after": 9466.939217518786
   }
  ]
 }
