@@ -1,21 +1,82 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 9269.756077751454,
+ "balance": 9245.18786949078,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798838099999
+   "last_candle_ms": 1798838999999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798838099999
+   "last_candle_ms": 1798838999999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798838099999
+   "last_candle_ms": 1798838999999
   }
  },
- "open": [],
+ "open": [
+  {
+   "id": "f96c41",
+   "symbol": "BTCUSDT",
+   "side": "BUY",
+   "entry": 47925.67,
+   "sl": 47539.18142857143,
+   "tp": 49004.717500000006,
+   "qty": 0.23984554170613082,
+   "notional": 11494.758282779261,
+   "risk": 92.69756077751454,
+   "fee_open": 5.747379141389631,
+   "rsi": 17.41,
+   "band": 48380.784724330224,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2027-01-01T21:29:59Z",
+   "opened_ms": 1798838999999,
+   "checked_until_ms": 1798839000000
+  },
+  {
+   "id": "d437ad",
+   "symbol": "ETHUSDT",
+   "side": "BUY",
+   "entry": 1570.75,
+   "sl": 1555.9985714285715,
+   "tp": 1611.1225000000002,
+   "qty": 6.280075623694587,
+   "notional": 9864.428785918271,
+   "risk": 92.64008698610063,
+   "fee_open": 4.9322143929591356,
+   "rsi": 19.15,
+   "band": 1586.780769679417,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2027-01-01T21:29:59Z",
+   "opened_ms": 1798838999999,
+   "checked_until_ms": 1798839000000
+  },
+  {
+   "id": "117f27",
+   "symbol": "PAXGUSDT",
+   "side": "BUY",
+   "entry": 3551.0,
+   "sl": 3549.41,
+   "tp": 3555.3085,
+   "qty": 7.822368192805214,
+   "notional": 27777.229452651314,
+   "risk": 12.437565426559903,
+   "fee_open": 13.88861472632566,
+   "rsi": 22.41,
+   "band": 3552.8410294328,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2027-01-01T21:29:59Z",
+   "opened_ms": 1798838999999,
+   "checked_until_ms": 1798839000000
+  }
+ ],
  "closed": [
   {
    "id": "bdbf44",
