@@ -1,5 +1,5 @@
 {
-  "balance": 3601.577210725687,
+  "balance": 3572.547594310502,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
@@ -1264,7 +1264,7 @@
       "fee_open": 4.0197927200465715,
       "opened_at": "2026-12-31T23:14:59Z",
       "opened_ms": 1798758899999,
-      "checked_until_ms": 1798769700000,
+      "checked_until_ms": 1798770000000,
       "source": "Signal-Bot",
       "capped": false
     },
@@ -1286,31 +1286,9 @@
       "fee_open": 7.240917867603717,
       "opened_at": "2027-01-01T00:44:59Z",
       "opened_ms": 1798764299999,
-      "checked_until_ms": 1798769700000,
+      "checked_until_ms": 1798770000000,
       "source": "Signal-Bot",
       "capped": false
-    },
-    {
-      "id": "387385",
-      "symbol": "PAXGUSDT",
-      "timeframe": "5m",
-      "category": "Re-Test",
-      "category_key": "RETEST",
-      "rsi": 32.755406706829135,
-      "side": "BUY",
-      "signal_entry": 3556.7,
-      "entry": 3556.7,
-      "sl": 3555.625357142857,
-      "tp": 3558.311964285714,
-      "qty": 10.17706185134825,
-      "notional": 36196.75588669032,
-      "risk": 10.936706825252513,
-      "fee_open": 18.09837794334516,
-      "opened_at": "2027-01-01T01:49:59Z",
-      "opened_ms": 1798768199999,
-      "checked_until_ms": 1798769700000,
-      "source": "Signal-Bot",
-      "capped": true
     }
   ],
   "closed": [
@@ -7685,6 +7663,33 @@
       "r_multiple": -1.319227311327723,
       "closed_at": "2027-01-01T00:25:31Z",
       "balance_after": 3626.916506536636
+    },
+    {
+      "id": "387385",
+      "symbol": "PAXGUSDT",
+      "timeframe": "5m",
+      "category": "Re-Test",
+      "category_key": "RETEST",
+      "rsi": 32.755406706829135,
+      "side": "BUY",
+      "signal_entry": 3556.7,
+      "entry": 3556.7,
+      "sl": 3555.625357142857,
+      "tp": 3558.311964285714,
+      "qty": 10.17706185134825,
+      "notional": 36196.75588669032,
+      "risk": 10.936706825252513,
+      "fee_open": 18.09837794334516,
+      "opened_at": "2027-01-01T01:49:59Z",
+      "opened_ms": 1798768199999,
+      "source": "Signal-Bot",
+      "capped": true,
+      "exit": 3555.625357142857,
+      "reason": "SL",
+      "pnl": -47.1279943585302,
+      "r_multiple": -4.309157693585892,
+      "closed_at": "2027-01-01T02:20:44Z",
+      "balance_after": 3572.547594310502
     }
   ],
   "created": "2026-12-08T11:45:35Z"
