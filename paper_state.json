@@ -1,9 +1,9 @@
 {
-  "balance": 3626.916506536636,
+  "balance": 3619.675588669032,
   "start_balance": 10000.0,
   "risk_percent": 1.0,
   "paused": false,
-  "telegram_offset": 644349732,
+  "telegram_offset": 644349733,
   "seen_channels": [
     "-1003990770236"
   ],
@@ -1241,7 +1241,8 @@
     "BTCUSDT_5m_MOMENTUM_2026-12-31 21:09:59.999000+00:00",
     "BTCUSDT_5m_RETEST_2026-12-31 21:34:59.999000+00:00",
     "BTCUSDT_15m_MOMENTUM_2026-12-31 23:14:59.999000+00:00",
-    "BTCUSDT_5m_MOMENTUM_2026-12-31 23:14:59.999000+00:00"
+    "BTCUSDT_5m_MOMENTUM_2026-12-31 23:14:59.999000+00:00",
+    "BTCUSDT_5m_MOMENTUM_2027-01-01 00:44:59.999000+00:00"
   ],
   "open": [
     {
@@ -1262,7 +1263,29 @@
       "fee_open": 4.0197927200465715,
       "opened_at": "2026-12-31T23:14:59Z",
       "opened_ms": 1798758899999,
-      "checked_until_ms": 1798764300000,
+      "checked_until_ms": 1798764600000,
+      "source": "Signal-Bot",
+      "capped": false
+    },
+    {
+      "id": "ec9e7f",
+      "symbol": "BTCUSDT",
+      "timeframe": "5m",
+      "category": "Momentum",
+      "category_key": "MOMENTUM",
+      "rsi": 36.51521450693206,
+      "side": "SELL",
+      "signal_entry": 49231.76,
+      "entry": 49231.76,
+      "sl": 49355.05892857143,
+      "tp": 49046.81160714286,
+      "qty": 0.29415636847448545,
+      "notional": 14481.835735207434,
+      "risk": 36.26916506536636,
+      "fee_open": 7.240917867603717,
+      "opened_at": "2027-01-01T00:44:59Z",
+      "opened_ms": 1798764299999,
+      "checked_until_ms": 1798764600000,
       "source": "Signal-Bot",
       "capped": false
     }
