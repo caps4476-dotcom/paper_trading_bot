@@ -1278,7 +1278,7 @@
       "fee_open": 5.864735352940945,
       "opened_at": "2027-01-02T04:14:59Z",
       "opened_ms": 1798863299999,
-      "checked_until_ms": 1798863600000,
+      "checked_until_ms": 1798863900000,
       "source": "Signal-Bot",
       "capped": false
     }
