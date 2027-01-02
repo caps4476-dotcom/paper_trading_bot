@@ -1,7 +1,7 @@
 {
  "strategy": "grid",
  "start_balance": 10000.0,
- "balance": 3882.979509151007,
+ "balance": 4220.024127909442,
  "created": "2026-12-21T18:01:23Z",
  "markets": {
   "BTCUSDT": {
@@ -9,24 +9,24 @@
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 51606.817267000566,
-   "checked_until_ms": 1798853700000,
-   "last_price": 47178.73
+   "checked_until_ms": 1798854000000,
+   "last_price": 47261.77
   },
   "ETHUSDT": {
    "spacing": 1.2,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 1648.5549241138963,
-   "checked_until_ms": 1798853700000,
-   "last_price": 1548.59
+   "checked_until_ms": 1798854000000,
+   "last_price": 1551.96
   },
   "PAXGUSDT": {
    "spacing": 0.5,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 3621.2159999999994,
-   "checked_until_ms": 1798853700000,
-   "last_price": 3539.88
+   "checked_until_ms": 1798854000000,
+   "last_price": 3540.06
   }
  },
  "open": [
@@ -335,23 +335,6 @@
    "category_key": "GRID",
    "opened_at": "2027-01-01T23:17:59Z",
    "opened_ms": 1798845479999
-  },
-  {
-   "id": "960de8",
-   "symbol": "ETHUSDT",
-   "side": "BUY",
-   "level": 6,
-   "entry": 1533.363384465771,
-   "qty": 0.21727835035185938,
-   "notional": 333.33333333333337,
-   "fee_open": 0.16666666666666669,
-   "tp": 1551.987231240659,
-   "sl": null,
-   "timeframe": "grid",
-   "category": "Grid",
-   "category_key": "GRID",
-   "opened_at": "2027-01-02T00:13:59Z",
-   "opened_ms": 1798848839999
   }
  ],
  "closed": [
@@ -2009,6 +1992,29 @@
    "reason": "TP",
    "closed_at": "2027-01-02T01:28:59Z",
    "fees": 0.33493265993265997,
+   "r_multiple": null
+  },
+  {
+   "id": "960de8",
+   "symbol": "ETHUSDT",
+   "side": "BUY",
+   "level": 6,
+   "entry": 1533.363384465771,
+   "qty": 0.21727835035185938,
+   "notional": 333.33333333333337,
+   "fee_open": 0.16666666666666669,
+   "tp": 1551.987231240659,
+   "sl": null,
+   "timeframe": "grid",
+   "category": "Grid",
+   "category_key": "GRID",
+   "opened_at": "2027-01-02T00:13:59Z",
+   "opened_ms": 1798848839999,
+   "exit": 1551.987231240659,
+   "pnl": 3.7112854251011527,
+   "reason": "TP",
+   "closed_at": "2027-01-02T01:38:59Z",
+   "fees": 0.3352732793522267,
    "r_multiple": null
   }
  ]
