@@ -1,7 +1,7 @@
 {
  "strategy": "grid",
  "start_balance": 10000.0,
- "balance": 3557.0687466678755,
+ "balance": 2557.068746667875,
  "created": "2026-12-21T18:01:23Z",
  "markets": {
   "BTCUSDT": {
@@ -9,24 +9,24 @@
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 51606.817267000566,
-   "checked_until_ms": 1798898700000,
-   "last_price": 46893.34
+   "checked_until_ms": 1798899000000,
+   "last_price": 46700.0
   },
   "ETHUSDT": {
    "spacing": 1.2,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 1648.5549241138963,
-   "checked_until_ms": 1798898700000,
-   "last_price": 1524.65
+   "checked_until_ms": 1798899000000,
+   "last_price": 1507.02
   },
   "PAXGUSDT": {
    "spacing": 0.5,
    "levels": 10,
    "lot_usd": 333.33333333333337,
    "anchor": 3621.2159999999994,
-   "checked_until_ms": 1798898700000,
-   "last_price": 3536.44
+   "checked_until_ms": 1798899000000,
+   "last_price": 3533.68
   }
  },
  "open": [
@@ -369,6 +369,57 @@
    "category_key": "GRID",
    "opened_at": "2027-01-02T04:59:59Z",
    "opened_ms": 1798865999999
+  },
+  {
+   "id": "6cc900",
+   "symbol": "BTCUSDT",
+   "side": "BUY",
+   "level": 10,
+   "entry": 46672.280484530165,
+   "qty": 0.007138426989379638,
+   "notional": 333.33333333333337,
+   "fee_open": 0.16666666666666669,
+   "tp": 47143.717661141585,
+   "sl": null,
+   "timeframe": "grid",
+   "category": "Grid",
+   "category_key": "GRID",
+   "opened_at": "2027-01-02T14:08:59Z",
+   "opened_ms": 1798898939999
+  },
+  {
+   "id": "6242b6",
+   "symbol": "ETHUSDT",
+   "side": "BUY",
+   "level": 7,
+   "entry": 1514.9630238521818,
+   "qty": 0.21991735865572815,
+   "notional": 333.33333333333337,
+   "fee_open": 0.16666666666666669,
+   "tp": 1533.363384465771,
+   "sl": null,
+   "timeframe": "grid",
+   "category": "Grid",
+   "category_key": "GRID",
+   "opened_at": "2027-01-02T14:08:59Z",
+   "opened_ms": 1798898939999
+  },
+  {
+   "id": "a647d7",
+   "symbol": "ETHUSDT",
+   "side": "BUY",
+   "level": 8,
+   "entry": 1496.7834675659556,
+   "qty": 0.22258841969203252,
+   "notional": 333.33333333333337,
+   "fee_open": 0.16666666666666669,
+   "tp": 1514.9630238521818,
+   "sl": null,
+   "timeframe": "grid",
+   "category": "Grid",
+   "category_key": "GRID",
+   "opened_at": "2027-01-02T14:08:59Z",
+   "opened_ms": 1798898939999
   }
  ],
  "closed": [
