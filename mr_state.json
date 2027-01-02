@@ -1,42 +1,21 @@
 {
  "strategy": "meanrev",
  "start_balance": 10000.0,
- "balance": 8694.044761913277,
+ "balance": 8747.303161738611,
  "risk_percent": 1.0,
  "created": "2026-12-21T18:01:25Z",
  "markets": {
   "BTCUSDT": {
-   "last_candle_ms": 1798895699999
+   "last_candle_ms": 1798896599999
   },
   "ETHUSDT": {
-   "last_candle_ms": 1798895699999
+   "last_candle_ms": 1798896599999
   },
   "PAXGUSDT": {
-   "last_candle_ms": 1798895699999
+   "last_candle_ms": 1798896599999
   }
  },
- "open": [
-  {
-   "id": "8dff76",
-   "symbol": "ETHUSDT",
-   "side": "BUY",
-   "entry": 1522.06,
-   "sl": 1508.952857142857,
-   "tp": 1541.1175,
-   "qty": 6.63691221346107,
-   "notional": 10101.778603620556,
-   "risk": 86.99095651215087,
-   "fee_open": 5.050889301810278,
-   "rsi": 23.95,
-   "band": 1526.5983528143008,
-   "timeframe": "15m",
-   "category": "Rückkehr zur Mitte",
-   "category_key": "MEANREV",
-   "opened_at": "2027-01-02T05:29:59Z",
-   "opened_ms": 1798867799999,
-   "checked_until_ms": 1798896300000
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": "bdbf44",
@@ -2212,6 +2191,31 @@
    "closed_at": "2027-01-02T02:47:59Z",
    "r_multiple": -1.4602329608938656,
    "balance_after": 8699.095651215088
+  },
+  {
+   "id": "8dff76",
+   "symbol": "ETHUSDT",
+   "side": "BUY",
+   "entry": 1522.06,
+   "sl": 1508.952857142857,
+   "tp": 1541.1175,
+   "qty": 6.63691221346107,
+   "notional": 10101.778603620556,
+   "risk": 86.99095651215087,
+   "fee_open": 5.050889301810278,
+   "rsi": 23.95,
+   "band": 1526.5983528143008,
+   "timeframe": "15m",
+   "category": "Rückkehr zur Mitte",
+   "category_key": "MEANREV",
+   "opened_at": "2027-01-02T05:29:59Z",
+   "opened_ms": 1798867799999,
+   "exit": 1530.85,
+   "pnl": 48.207510523523844,
+   "reason": "ZEIT",
+   "closed_at": "2027-01-02T13:29:59Z",
+   "r_multiple": 0.5541669209809209,
+   "balance_after": 8747.303161738611
   }
  ]
 }
